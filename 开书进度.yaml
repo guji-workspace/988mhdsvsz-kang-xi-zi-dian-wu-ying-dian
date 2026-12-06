@@ -1,27 +1,47 @@
-# 康熙字典（988mhdsvsz）开书进度。只放状态，叙述写 经验/。
+# 开书进度：本书开书流程的唯一当前状态（小步号 1a–1f 见 guji-manager doc/1-新书启动）。会话换了读这份续上。
 book_id: 988mhdsvsz
 work_id: d59f2mbtcf7k
-title: 康熙字典
-edition: 清康熙五十五年內府刻本
-holding: 哈佛燕京圖書館 T 5173 0735 c.1
-image_source:
-  kind: harvard-iiif
-  manifest: https://nrs.lib.harvard.edu/URN-3:FHCL:4339956:MANIFEST:2
-  volumes: 40
-  images: 3869
-approvals:   # sheldon 2026-12-06 全部同意，只限本书
-  - db_push
-  - pack_upload_and_first_run_main
-  - first_run_GUJI_ALLOW_NO_EVENTS
-  - code_release_tag
-  - book_text_book_index_commit_merge
+title: 康熙字典（清康熙五十五年內府刻本）
+ws_repo: guji-workspace/988mhdsvsz-kang-xi-zi-dian-wu-ying-dian
+project: KX
+goal: v0.1
+vols: {total: 40, registered: "", pages: 3869}   # 图数；每册首尾单页，余为对开
+source:
+  root: harvard-iiif       # https://nrs.lib.harvard.edu/URN-3:FHCL:4339956:MANIFEST:2，/full/max/ 原尺寸；Commons「Harvard drs 17752267」为降采样，不用
+  files: []
+  pages: []
+  chosen_by: sheldon
+  chosen_on: 2026-12-06
+  note: "哈佛燕京 T 5173 0735 c.1；云端连不上哈佛与 Commons，原图在用户本机取"
+reference: {source: "kanripo KR1j0048（文淵閣本，候选）", file: "", line_is_column: false, reference_trust: null, accuracy: "", decided_by: null, on: null}
+approvals:               # 开书授权（范围只限本书），sheldon 2026-12-06 全部同意
+  by: sheldon
+  on: 2026-12-06
+  items: [db_push, pack_upload_and_first_run_main, first_run_GUJI_ALLOW_NO_EVENTS, code_release_tag, book_text_book_index_commit_merge]
+runtime: {where: cloud, cv: 0.10.35, venv: /opt/guji-venv, decided_by: sheldon, on: 2026-12-06}
 steps:
-  1a: {status: done, note: "book-index #3354 已合（12-06，挂哈佛 IIIF、藏印、行款）；先行册待定"}
-  1b: {status: in_progress, note: "书仓已建；待 cv 环境、db init/push、任务库 WS_REPOS 登记"}
-  1c: {status: pending}
-  1d: {status: pending, note: "无逐列整理本；参校候选：Kanripo KR1j0048（文淵閣本全文 262 万字，按四库页标 pb）、维基文库四库本逐页文字、识典古籍粗校本"}
-  1e: {status: pending}
-  1f: {status: pending}
-dev_vols: []   # 先行册待定
-jobs_registry: pending
-waiting_on_people: []
+  1a:                      # 元数据
+    book_index: {status: done, on: 2026-12-06, note: "book-index #3354 已合"}
+    version_choice: {status: done, on: 2026-12-06, note: "sheldon 定殿本哈佛藏；IIIF 与 Commons PDF 像素比对为同批扫描"}
+  1b:                      # 开仓
+    ws_repo: {status: done, on: 2026-12-06, note: "guji start new 生成初始文件"}
+    db_init: {status: pending, note: "要先有最小 books/<册>.yaml；db init 之后立刻写 glyph_store/meta.jsonl 的 book_edition"}
+    code_k1: {status: pending, note: "code/{code.yaml,defaults.yaml,samples.yaml} 加 k1 release"}
+    jobs_registry: {status: pending, note: "`job submit` 在 WS_REPOS 没登记时会按本机书仓的 origin 或 gh 搜索自动补 ws_repo（找不到才报）；bench 同走 jobs.spec.ws_repo_of 自动找，不必手工登记；仓里要提交 .central.json"}
+  1c:                      # 原图与书影
+    commons_sha1: {status: pending, note: "云会话 Commons 429：Actions 取件、核 sha1；退而求其次浏览器下载"}
+    vol_split: {status: pending, note: "册划分（末册排除封底、附书起点）、拆页、src-sizes"}
+    source_register: {status: pending}
+    cos_tier: {status: pending, note: "guji start source cos-tier；cos-check IoU≥0.9"}
+  1d:                      # 整理本与页钉位
+    reference: {status: pending, note: "参校本是 OCR 稿要先清书眉、版心；别当快审预选"}
+    corpus_pins: {status: pending}
+  1e:                      # 版式与参数
+    layout: {status: pending, file: layout_profile.yaml}
+    page_kinds: {status: pending}
+    row_layout: {status: pending, note: "按页行款：expected_cols_pages 与 chars_per_line_pages 都核，列数字数各抽页叠图看；边列宽（<中位数 80% 报）"}
+    checkup: {status: pending, note: "合格标准：cut_gate 无整页拒、按页碎格数无异常页；用户定目标人审率"}
+  1f:                      # 先行册试跑与冷启动
+    borrow_run: {status: pending}
+    glyph_review: {status: pending}
+    book_text_entry: {status: pending, note: "首次出包前建 book-text 条目骨架，再 u_migrate、uid init；首发前 GUJI_AUTO_ONLINE_LISTS=0"}
