@@ -16,10 +16,10 @@ approvals:   # sheldon 2026-12-06 全部同意，只限本书
   - code_release_tag
   - book_text_book_index_commit_merge
 steps:
-  1a: {status: in_progress, note: "book-index #3354 待合（挂哈佛 IIIF、藏印、行款）"}
+  1a: {status: done, note: "book-index #3354 已合（12-06，挂哈佛 IIIF、藏印、行款）；先行册待定"}
   1b: {status: in_progress, note: "书仓已建；待 cv 环境、db init/push、任务库 WS_REPOS 登记"}
   1c: {status: pending}
-  1d: {status: pending, note: "无逐列整理本；参校候选：四库本（维基文库逐页文字）、识典古籍粗校本、Kanripo KR1j0048"}
+  1d: {status: pending, note: "无逐列整理本；参校候选：Kanripo KR1j0048（文淵閣本全文 262 万字，按四库页标 pb）、维基文库四库本逐页文字、识典古籍粗校本"}
   1e: {status: pending}
   1f: {status: pending}
 dev_vols: []   # 先行册待定
