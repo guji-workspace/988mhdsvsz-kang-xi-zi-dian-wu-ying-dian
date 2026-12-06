@@ -1,0 +1,27 @@
+# 康熙字典（988mhdsvsz）开书进度。只放状态，叙述写 经验/。
+book_id: 988mhdsvsz
+work_id: d59f2mbtcf7k
+title: 康熙字典
+edition: 清康熙五十五年內府刻本
+holding: 哈佛燕京圖書館 T 5173 0735 c.1
+image_source:
+  kind: harvard-iiif
+  manifest: https://nrs.lib.harvard.edu/URN-3:FHCL:4339956:MANIFEST:2
+  volumes: 40
+  images: 3869
+approvals:   # sheldon 2026-12-06 全部同意，只限本书
+  - db_push
+  - pack_upload_and_first_run_main
+  - first_run_GUJI_ALLOW_NO_EVENTS
+  - code_release_tag
+  - book_text_book_index_commit_merge
+steps:
+  1a: {status: in_progress, note: "book-index #3354 待合（挂哈佛 IIIF、藏印、行款）"}
+  1b: {status: in_progress, note: "书仓已建；待 cv 环境、db init/push、任务库 WS_REPOS 登记"}
+  1c: {status: pending}
+  1d: {status: pending, note: "无逐列整理本；参校候选：四库本（维基文库逐页文字）、识典古籍粗校本、Kanripo KR1j0048"}
+  1e: {status: pending}
+  1f: {status: pending}
+dev_vols: []   # 先行册待定
+jobs_registry: pending
+waiting_on_people: []

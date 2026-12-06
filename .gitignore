@@ -1,0 +1,9 @@
+data_full/
+output/
+products/
+cache/
+_packs/
+reports/
+perf/
+__pycache__/
+*.pyc
