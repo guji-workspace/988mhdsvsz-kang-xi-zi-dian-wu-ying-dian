@@ -25,7 +25,7 @@ steps:
     version_choice: {status: done, on: 2026-12-06, note: "sheldon 定殿本哈佛藏；IIIF 与 Commons PDF 像素比对为同批扫描"}
   1b:                      # 开仓
     ws_repo: {status: done, on: 2026-12-06, note: "guji start new 生成初始文件"}
-    db_init: {status: pending, note: "要先有最小 books/<册>.yaml；db init 之后立刻写 glyph_store/meta.jsonl 的 book_edition"}
+    db_init: {status: done, on: 2026-12-07, note: "books/01–03 最小册配置＋book_defaults（cv 0.10.35）；meta.book_edition 已写；db push（含 --with-glyph）后 behind 0、unpushed 空。其余册登记后补 books/<NN>.yaml"}
     code_k1: {status: pending, note: "code/{code.yaml,defaults.yaml,samples.yaml} 加 k1 release"}
     jobs_registry: {status: pending, note: "`job submit` 在 WS_REPOS 没登记时会按本机书仓的 origin 或 gh 搜索自动补 ws_repo（找不到才报）；bench 同走 jobs.spec.ws_repo_of 自动找，不必手工登记；仓里要提交 .central.json"}
   1c:                      # 原图与书影
