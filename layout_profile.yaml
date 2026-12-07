@@ -2,9 +2,9 @@
 layout_profile:
   script: 刻本                  # 武英殿（内府）刻，康熙体
   image: 合扫对开               # 哈佛 IIIF：每册首尾单页，其余一图＝前叶 b 面＋后叶 a 面（约 3850×3350）
-  grid:                         # fixed（有界行格）| free
-  slots_per_col: 12             # 大字行十二字；小字双行二十四字（书格著录，待叠图核）
-  cols_per_page: 8              # 半叶八行（待核）
+  grid: fixed                   # 有界行，列距均匀；书名外括线会骗自由模式，用网格模式（column_grid＋col_pitch 192）
+  slots_per_col: 12             # 大字 12；实际按小字 24 格切（chars_per_line 24，小字行距 92–95px）。字头大字占 2 小字行×整列宽，cv 现切成上下两半（待 cv 支持）
+  cols_per_page: 8              # 半叶八大列，每列注文双行（12-07 v03／v20 试跑核过）；天头宽，版框上沿约在页高 21%（top_band_frac 0.3）
   frame: 四周雙邊
   banxin: 白口，單魚尾
   jiazhu: 有，释文主体为双行小字，占比大（字头大字＋小字释文）

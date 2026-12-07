@@ -37,7 +37,7 @@ steps:
     reference: {status: done, on: 2026-12-07, note: "Kanripo KR1j0048 文淵閣四庫本（录入本，非 OCR、非殿本），tools/make_kanripo_ref.py 按殿本册切成 corpus/kx_wyg_kanripo_vNN.txt（v03–38＝卷一至卷三十六，v39 補遺，v40 備考，v01–02 共用前附）；form: text、script: trad、accuracy: low（待 1f 量）；补字码 KR1098 记 𠀤（22871 处），查不到的记 〓（约 6500 处，0.3%）；语料 v1（底库 b38）已推中心库，各册 corpus: 1，verify 干净"}
     corpus_pins: {status: skipped, note: "没有殿本逐列整理本（四庫本一行≠殿本一列），只能 8-gram 字流对位，不钉页位、不配格位表；1f 放行率预期要按此打折"}
   1e:                      # 版式与参数
-    layout: {status: pending, file: layout_profile.yaml}
+    layout: {status: in_progress, file: layout_profile.yaml, note: "12-07 v03 5 页＋v20 3 页试跑到 cell_shrink：网格模式 8 列全过闸，小字格切得准；字头大字被切成上下两半，是 cv 需求（已报 GM1）。书层：column_grid、top/bottom_band_frac、chars_per_line 24、reference_profile text；册层 col_pitch 192、period_prior 92（v03 实测）"}
     page_kinds: {status: pending}
     row_layout: {status: pending, note: "按页行款：expected_cols_pages 与 chars_per_line_pages 都核，列数字数各抽页叠图看；边列宽（<中位数 80% 报）"}
     checkup: {status: pending, note: "合格标准：cut_gate 无整页拒、按页碎格数无异常页；用户定目标人审率"}
