@@ -16,14 +16,20 @@ def columns(prod, p, W, H):
 
 def detect(gray, col, pitch=92):
     _, x0, x1, y0, y1 = col
-    x0, x1, y0, y1 = int(x0) + 8, int(x1) - 8, int(y0), int(y1)
-    ink = (gray[y0:y1, x0:x1] < 120).astype(np.uint8)
+    x0, x1, y0, y1 = int(x0) + 8, int(x1) - 8, int(y0) + 25, int(y1) - 25   # 避开上下版框粗线
+    H, W = gray.shape
+    x0, x1, y0, y1 = max(0, x0), min(W, x1), max(0, y0), min(H, y1)
+    if y1 - y0 < 3 * pitch or x1 - x0 < 60:
+        return []
+    ink = np.ascontiguousarray((gray[y0:y1, x0:x1] < 120).astype(np.uint8))
     h, w = ink.shape
     n, lab, st, _ = cv2.connectedComponentsWithStats(ink, connectivity=8)
     hit = np.zeros(h, bool)
     for i in range(1, n):
         cx, cy, cw, ch, area = st[i]
         if cw < 15 or area < 60:            # 细竖线（书名括线）、噪点
+            continue
+        if ch < 14 and cw > 0.7 * w:         # 横贯的细横线（版框、界行残段）
             continue
         if cx < 0.45 * w and cx + cw > 0.55 * w:
             if ch > 2.2 * pitch:            # 太高的是括线连成的框，不是字
@@ -50,6 +56,9 @@ def detect(gray, col, pitch=92):
             continue
         prof = opened[a:b + 1].sum(axis=0)
         if prof[int(w * 0.35):int(w * 0.65)].min() == 0:   # 中缝有一条白缝通到底：是夹注两行（被括线连起来），不是大字
+            continue
+        cols_ink = np.flatnonzero(prof > 0)
+        if len(cols_ink) == 0 or (cols_ink[-1] - cols_ink[0]) < 0.55 * w:   # 字身窄：是居中的单行小字（「古文」之类），不是大字
             continue
         out.append((x0, y0 + a, x1, y0 + b))
     return out
