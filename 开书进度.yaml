@@ -34,8 +34,8 @@ steps:
     source_register: {status: done, on: 2026-12-07, note: "tools/register_harvard_vol.py：R2 源件 zip → spreads 拆页 → 发布页表。40 册全部 r001，共 7658 页。别的会话取：guji source pull <册> --book-id 988mhdsvsz --vol NN。manager PR #2103 发版后改用 guji source spreads r2:… --publish"}
     cos_tier: {status: pending, note: "guji start source cos-tier；cos-check IoU≥0.9"}
   1d:                      # 整理本与页钉位
-    reference: {status: pending, note: "参校本是 OCR 稿要先清书眉、版心；别当快审预选"}
-    corpus_pins: {status: pending}
+    reference: {status: done, on: 2026-12-07, note: "Kanripo KR1j0048 文淵閣四庫本（录入本，非 OCR、非殿本），tools/make_kanripo_ref.py 按殿本册切成 corpus/kx_wyg_kanripo_vNN.txt（v03–38＝卷一至卷三十六，v39 補遺，v40 備考，v01–02 共用前附）；form: text、script: trad、accuracy: low（待 1f 量）；补字码 KR1098 记 𠀤（22871 处），查不到的记 〓（约 6500 处，0.3%）；语料 v1（底库 b38）已推中心库，各册 corpus: 1，verify 干净"}
+    corpus_pins: {status: skipped, note: "没有殿本逐列整理本（四庫本一行≠殿本一列），只能 8-gram 字流对位，不钉页位、不配格位表；1f 放行率预期要按此打折"}
   1e:                      # 版式与参数
     layout: {status: pending, file: layout_profile.yaml}
     page_kinds: {status: pending}
