@@ -38,9 +38,9 @@ steps:
     corpus_pins: {status: skipped, note: "没有殿本逐列整理本（四庫本一行≠殿本一列），只能 8-gram 字流对位，不钉页位、不配格位表；1f 放行率预期要按此打折"}
   1e:                      # 版式与参数
     layout: {status: in_progress, file: layout_profile.yaml, note: "12-07 v03 5 页＋v20 3 页试跑到 cell_shrink：网格模式 8 列全过闸，小字格切得准；字头大字被切成上下两半，是 cv 需求（已报 GM1）。书层：column_grid、top/bottom_band_frac、chars_per_line 24、reference_profile text；册层 col_pitch 192、period_prior 92（v03 实测）"}
-    page_kinds: {status: in_progress, note: "12-07 v03 整册试跑（沙箱）：88 页＝正文 72（含 9–10 卷首部首目錄，大字「X部」短列，应声明 roster）、空白 15（2–8 护叶、84–87 尾护叶；28、36、62 是部末只剩版框的半叶，62 首列有「…也」两三字被判空，要核）、书衣 1（88）。cut_gate 不过的全是空白／书衣页。其余册待 cv 字头修好后再普查"}
+    page_kinds: {status: in_progress, note: "12-07 全书普查（缩略图＋墨量）：7658 页＝空白 439、每册书衣 1、前附 v01–02 约 273、正文约 6900；外部参考切分 46 段对上 v03–v40 逐册页数全符。v03 整册试跑（沙箱）：88 页＝正文 72（含 9–10 卷首部首目錄，大字「X部」短列，应声明 roster）、空白 15（2–8 护叶、84–87 尾护叶；28、36、62 是部末只剩版框的半叶，62 首列有「…也」两三字被判空，要核）、书衣 1（88）。cut_gate 不过的全是空白／书衣页。其余册待 cv 字头修好后再普查"}
     row_layout: {status: pending, note: "按页行款：expected_cols_pages 与 chars_per_line_pages 都核，列数字数各抽页叠图看；边列宽（<中位数 80% 报）"}
-    checkup: {status: pending, note: "合格标准：cut_gate 无整页拒、按页碎格数无异常页；用户定目标人审率"}
+    checkup: {status: done, on: 2026-12-07, file: 经验/实验记录/2026-12-07-开书体检单.md, target_review_rate: "0.5%（建议，待 sheldon 定）", note: "合格标准：cut_gate 无整页拒、按页碎格数无异常页；用户定目标人审率"}
   1f:                      # 先行册试跑与冷启动
     borrow_run: {status: pending}
     glyph_review: {status: pending}
