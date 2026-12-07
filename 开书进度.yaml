@@ -5,7 +5,7 @@ title: 康熙字典（清康熙五十五年內府刻本）
 ws_repo: guji-workspace/988mhdsvsz-kang-xi-zi-dian-wu-ying-dian
 project: KX
 goal: v0.1
-vols: {total: 40, registered: "", pages: 3869}   # 图数；每册首尾单页，余为对开
+vols: {total: 40, registered: "01-03", pages: 3869}   # 图数；每册首尾单页，余为对开
 source:
   root: harvard-iiif       # https://nrs.lib.harvard.edu/URN-3:FHCL:4339956:MANIFEST:2，/full/max/ 原尺寸；Commons「Harvard drs 17752267」为降采样，不用
   files: []
@@ -30,8 +30,8 @@ steps:
     jobs_registry: {status: pending, note: "`job submit` 在 WS_REPOS 没登记时会按本机书仓的 origin 或 gh 搜索自动补 ws_repo（找不到才报）；bench 同走 jobs.spec.ws_repo_of 自动找，不必手工登记；仓里要提交 .central.json"}
   1c:                      # 原图与书影
     commons_sha1: {status: pending, note: "云会话 Commons 429：Actions 取件、核 sha1；退而求其次浏览器下载"}
-    vol_split: {status: pending, note: "册划分（末册排除封底、附书起点）、拆页、src-sizes"}
-    source_register: {status: pending}
+    vol_split: {status: in_progress, note: "一册＝哈佛一册；对开按书脊拆，01–03 核对图逐张看过全对；首尾书衣单页"}
+    source_register: {status: in_progress, note: "tools/register_harvard_vol.py：R2 源件 zip → spreads 拆页（人看核对图）→ 发布页表。01 r001 180 页、02 r001 116 页、03 r001 88 页（12-07）"}
     cos_tier: {status: pending, note: "guji start source cos-tier；cos-check IoU≥0.9"}
   1d:                      # 整理本与页钉位
     reference: {status: pending, note: "参校本是 OCR 稿要先清书眉、版心；别当快审预选"}
