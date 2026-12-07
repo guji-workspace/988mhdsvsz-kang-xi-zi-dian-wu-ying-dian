@@ -42,6 +42,6 @@ steps:
     row_layout: {status: pending, note: "按页行款：expected_cols_pages 与 chars_per_line_pages 都核，列数字数各抽页叠图看；边列宽（<中位数 80% 报）"}
     checkup: {status: done, on: 2026-12-07, file: 经验/实验记录/2026-12-07-开书体检单.md, target_review_rate: "0.5%（sheldon 12-07 定）", note: "合格标准：cut_gate 无整页拒、按页碎格数无异常页；用户定目标人审率"}
   1f:                      # 先行册试跑与冷启动
-    borrow_run: {status: pending}
+    borrow_run: {status: in_progress, note: "12-07 沙箱（/home/user/kx-pilot，cv dev 字头 v4＋ink 二值＋借全唐文）v03 整册 22810 格放行 83.4%；88 页 63 页 8-gram 锚定，65/79/80 锚不上放行 27–43%。等字头再改一版并发版，书层开 big_head、ink 后正式跑，再出快审页（发布前问 sheldon）"}
     glyph_review: {status: pending}
     book_text_entry: {status: pending, note: "首次出包前建 book-text 条目骨架，再 u_migrate、uid init；首发前 GUJI_AUTO_ONLINE_LISTS=0"}
