@@ -25,13 +25,13 @@ steps:
     version_choice: {status: done, on: 2026-12-06, note: "sheldon 定殿本哈佛藏；IIIF 与 Commons PDF 像素比对为同批扫描"}
   1b:                      # 开仓
     ws_repo: {status: done, on: 2026-12-06, note: "guji start new 生成初始文件"}
-    db_init: {status: done, on: 2026-12-07, note: "books/01–03 最小册配置＋book_defaults（cv 0.10.35）；meta.book_edition 已写；db push（含 --with-glyph）后 behind 0、unpushed 空。其余册登记后补 books/<NN>.yaml"}
+    db_init: {status: done, on: 2026-12-07, note: "books/01–40 册配置＋book_defaults（cv 0.10.35）；meta.book_edition 已写；04–40 于 12-07 补齐推库（37 行新增、0 删），behind 0、unpushed 空"}
     code_k1: {status: pending, note: "code/{code.yaml,defaults.yaml,samples.yaml} 加 k1 release"}
     jobs_registry: {status: pending, note: "`job submit` 在 WS_REPOS 没登记时会按本机书仓的 origin 或 gh 搜索自动补 ws_repo（找不到才报）；bench 同走 jobs.spec.ws_repo_of 自动找，不必手工登记；仓里要提交 .central.json"}
   1c:                      # 原图与书影
     commons_sha1: {status: pending, note: "云会话 Commons 429：Actions 取件、核 sha1；退而求其次浏览器下载"}
-    vol_split: {status: in_progress, note: "一册＝哈佛一册；对开按书脊拆，01–03 核对图逐张看过全对；首尾书衣单页"}
-    source_register: {status: in_progress, note: "tools/register_harvard_vol.py：R2 源件 zip → spreads 拆页（人看核对图）→ 发布页表。01 r001 180 页、02 r001 116 页、03 r001 88 页（12-07）"}
+    vol_split: {status: done, on: 2026-12-07, note: "一册＝哈佛一册；对开按书脊拆，01–03 核对图逐张看过全对；04–40 自动，只 v27 第 133 张（空白护叶）报弱折痕，看过照拆；首尾书衣单页"}
+    source_register: {status: done, on: 2026-12-07, note: "tools/register_harvard_vol.py：R2 源件 zip → spreads 拆页 → 发布页表。40 册全部 r001，共 7658 页。别的会话取：guji source pull <册> --book-id 988mhdsvsz --vol NN。manager PR #2103 发版后改用 guji source spreads r2:… --publish"}
     cos_tier: {status: pending, note: "guji start source cos-tier；cos-check IoU≥0.9"}
   1d:                      # 整理本与页钉位
     reference: {status: pending, note: "参校本是 OCR 稿要先清书眉、版心；别当快审预选"}
