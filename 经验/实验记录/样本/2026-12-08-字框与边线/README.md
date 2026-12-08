@@ -6,3 +6,4 @@
 - `patch/`：char_patch（2e 后、3a 读的图）；`column/`：所在列的 column_image；`cell_shrink/`：所在页的 cell_shrink 产物（bbox、flags）。
 - `edgeline-03.json`：整册 char_patch 左右外缘 15% 内有 ≥70% 高的墨列的格（4,318／23,051），`[patch 名, L|R]`，是边线（界行／版框／框边）残留候选。
 - 格号写法 `册:页:列:格`，patch 名 `p页c列s格.png`。
+- `random3000.zip`：第 3 册 char_patch 随机 3000 个（seed 20261208，不挑），量误伤用。
