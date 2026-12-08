@@ -1,0 +1,242 @@
+[
+ {
+  "id": "03:59:3:16b",
+  "char": "增",
+  "patch": "patch/p0059c03s16b.png"
+ },
+ {
+  "id": "03:75:8:23",
+  "char": "增",
+  "patch": "patch/p0075c08s23.png"
+ },
+ {
+  "id": "03:56:8:21a",
+  "char": "註",
+  "patch": "patch/p0056c08s21a.png"
+ },
+ {
+  "id": "03:53:8:22a",
+  "char": "註",
+  "patch": "patch/p0053c08s22a.png"
+ },
+ {
+  "id": "03:34:2:13a",
+  "char": "廣",
+  "patch": "patch/p0034c02s13a.png"
+ },
+ {
+  "id": "03:79:5:16a",
+  "char": "增",
+  "patch": "patch/p0079c05s16a.png"
+ },
+ {
+  "id": "03:69:7:7",
+  "char": "增",
+  "patch": "patch/p0069c07s7.png"
+ },
+ {
+  "id": "03:51:4:11b",
+  "char": "增",
+  "patch": "patch/p0051c04s11b.png"
+ },
+ {
+  "id": "03:21:8:8a",
+  "char": "增",
+  "patch": "patch/p0021c08s8a.png"
+ },
+ {
+  "id": "03:47:3:7a",
+  "char": "集",
+  "patch": "patch/p0047c03s7a.png"
+ },
+ {
+  "id": "03:77:8:24a",
+  "char": "集",
+  "patch": "patch/p0077c08s24a.png"
+ },
+ {
+  "id": "03:29:4:18b",
+  "char": "集",
+  "patch": "patch/p0029c04s18b.png"
+ },
+ {
+  "id": "03:34:6:21a",
+  "char": "集",
+  "patch": "patch/p0034c06s21a.png"
+ },
+ {
+  "id": "03:76:5:21a",
+  "char": "集",
+  "patch": "patch/p0076c05s21a.png"
+ },
+ {
+  "id": "03:68:3:18a",
+  "char": "集",
+  "patch": "patch/p0068c03s18a.png"
+ },
+ {
+  "id": "03:19:5:12a",
+  "char": "韻",
+  "patch": "patch/p0019c05s12a.png"
+ },
+ {
+  "id": "03:14:5:24b",
+  "char": "韻",
+  "patch": "patch/p0014c05s24b.png"
+ },
+ {
+  "id": "03:11:4:15a",
+  "char": "韻",
+  "patch": "patch/p0011c04s15a.png"
+ },
+ {
+  "id": "03:54:1:21b",
+  "char": "韻",
+  "patch": "patch/p0054c01s21b.png"
+ },
+ {
+  "id": "03:54:2:13b",
+  "char": "韻",
+  "patch": "patch/p0054c02s13b.png"
+ },
+ {
+  "id": "03:41:2:9a",
+  "char": "韻",
+  "patch": "patch/p0041c02s9a.png"
+ },
+ {
+  "id": "03:50:6:9b",
+  "char": "註",
+  "patch": "patch/p0050c06s9b.png"
+ },
+ {
+  "id": "03:40:4:21b",
+  "char": "註",
+  "patch": "patch/p0040c04s21b.png"
+ },
+ {
+  "id": "03:75:4:16a",
+  "char": "註",
+  "patch": "patch/p0075c04s16a.png"
+ },
+ {
+  "id": "03:76:8:10b",
+  "char": "註",
+  "patch": "patch/p0076c08s10b.png"
+ },
+ {
+  "id": "03:70:1:13a",
+  "char": "廣",
+  "patch": "patch/p0070c01s13a.png"
+ },
+ {
+  "id": "03:41:8:5a",
+  "char": "廣",
+  "patch": "patch/p0041c08s5a.png"
+ },
+ {
+  "id": "03:41:3:11a",
+  "char": "廣",
+  "patch": "patch/p0041c03s11a.png"
+ },
+ {
+  "id": "03:56:8:1a",
+  "char": "廣",
+  "patch": "patch/p0056c08s1a.png"
+ },
+ {
+  "id": "03:70:5:4b",
+  "char": "廣",
+  "patch": "patch/p0070c05s4b.png"
+ },
+ {
+  "id": "03:56:2:10b",
+  "char": "正",
+  "patch": "patch/p0056c02s10b.png"
+ },
+ {
+  "id": "03:68:8:19a",
+  "char": "正",
+  "patch": "patch/p0068c08s19a.png"
+ },
+ {
+  "id": "03:12:1:23a",
+  "char": "正",
+  "patch": "patch/p0012c01s23a.png"
+ },
+ {
+  "id": "03:19:5:11a",
+  "char": "正",
+  "patch": "patch/p0019c05s11a.png"
+ },
+ {
+  "id": "03:58:2:10a",
+  "char": "正",
+  "patch": "patch/p0058c02s10a.png"
+ },
+ {
+  "id": "03:22:1:24b",
+  "char": "正",
+  "patch": "patch/p0022c01s24b.png"
+ },
+ {
+  "id": "03:47:4:24b",
+  "char": "說",
+  "patch": "patch/p0047c04s24b.png"
+ },
+ {
+  "id": "03:27:4:9a",
+  "char": "說",
+  "patch": "patch/p0027c04s9a.png"
+ },
+ {
+  "id": "03:77:7:13a",
+  "char": "說",
+  "patch": "patch/p0077c07s13a.png"
+ },
+ {
+  "id": "03:70:4:18b",
+  "char": "說",
+  "patch": "patch/p0070c04s18b.png"
+ },
+ {
+  "id": "03:47:7:12a",
+  "char": "說",
+  "patch": "patch/p0047c07s12a.png"
+ },
+ {
+  "id": "03:27:4:18b",
+  "char": "說",
+  "patch": "patch/p0027c04s18b.png"
+ },
+ {
+  "id": "03:16:5:4a",
+  "char": "文",
+  "patch": "patch/p0016c05s4a.png"
+ },
+ {
+  "id": "03:46:1:20b",
+  "char": "文",
+  "patch": "patch/p0046c01s20b.png"
+ },
+ {
+  "id": "03:76:1:7a",
+  "char": "文",
+  "patch": "patch/p0076c01s7a.png"
+ },
+ {
+  "id": "03:60:6:23a",
+  "char": "文",
+  "patch": "patch/p0060c06s23a.png"
+ },
+ {
+  "id": "03:54:1:17",
+  "char": "文",
+  "patch": "patch/p0054c01s17.png"
+ },
+ {
+  "id": "03:19:2:1",
+  "char": "文",
+  "patch": "patch/p0019c02s1.png"
+ }
+]
