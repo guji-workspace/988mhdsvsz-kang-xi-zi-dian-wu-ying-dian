@@ -169,7 +169,8 @@ def _dbest(dd, x, sx, dy, ks=range(8,22,2)):
         else:
             m=v>best; best[m]=v[m]; bk[m]=k
     return best,bk
-def detect3(g, colx, pitch=94, tol=12, ins=20, mcov=0.88):
+DBG=None
+def detect3(g, colx, pitch=94, tol=12, ins=20, mcov=0.88, shortcor=0.45, mcneed=1):
     """各角斜边长独立；上下边、左右边只量去掉 ins 的中段。"""
     b=binar(g); S=Scorer(b); H,W=b.shape; found=[]
     cache={}
@@ -206,26 +207,67 @@ def detect3(g, colx, pitch=94, tol=12, ins=20, mcov=0.88):
                             y1=int(ys[i])
                             el=S.vcov(x0,y1-4,y1+8); er=S.vcov(x1,y1-4,y1+8)
                             sl=min(S.vcov(x0,y0+ins,y0+ins+q),S.vcov(x0,y1-ins-q,y1-ins)); sr=min(S.vcov(x1,y0+ins,y0+ins+q),S.vcov(x1,y1-ins-q,y1-ins))
-                            gi=max(S.hcov(y0+9,x0+ins,x1-ins) if y0>ya+25 else 0,S.hcov(y1-9,x0+ins,x1-ins) if y1<cb-25 else 0)
+                            gi=max(S.hcov(y0+9,x0+ins,x1-ins) if y0>ya+25 else 0,0.77*S.hcov(y1-9,x0+ins,x1-ins) if y1<cb-25 else 0)
                             xm=x1 if hi_==0 else x0
                             # 中缝边在框底须断开，除非紧接下一框（下一框的帽在 25px 内）
                             # 中缝边的「缺口」：八角框的角在框边线上留下缺口（斜角把直角切掉）；字内假底处中缝线是连贯的
                             xs_=range(max(0,xm-4),min(W,xm+5)); prof=[int(b[y0+ins:y1-ins,x].sum()) for x in xs_]
                             xl=list(xs_)[int(np.argmax(prof))]
+                            def gap2(ya_,yb_):
+                                r=(b[max(0,ya_):yb_, max(0,xl-1):xl+2]>0).any(1)
+                                e=~r; return bool((e[:-1]&e[1:]).any()) if len(e)>1 else False
+                            def mcorner(yc,down):
+                                # 中缝边一侧的角：中缝竖线、斜角、横线须连成一片（字的横笔与框边之间总有空隙）
+                                inward=-1 if hi_==0 else 1   # 框内方向
+                                xa,xb=sorted((xl-inward*4, xl+inward*30)); ya_,yb_=(yc-28,yc+5) if down else (yc-5,yc+28)
+                                ya_=max(0,ya_); xa=max(0,xa)
+                                w=cv2.dilate(b[ya_:yb_, xa:xb+1],np.ones((3,3),np.uint8))
+                                if w.size==0: return False
+                                n_,lab=cv2.connectedComponents((w>0).astype(np.uint8),connectivity=8)
+                                vy=(yc-22-ya_) if down else (yc+22-ya_)
+                                vx=xl-xa; vs=set(lab[max(0,vy-3):vy+4, max(0,vx-2):vx+3].ravel())-{0}
+                                hy=yc-ya_; hx=(xl+inward*26)-xa
+                                hs=set(lab[max(0,hy-4):hy+5, max(0,min(hx,w.shape[1]-1)-2):hx+3].ravel())-{0}
+                                return bool(vs&hs)
                             def notch(yc): return float((b[max(0,yc-2):yc+3, max(0,xl-1):xl+2]>0).any(1).mean())
-                            strongb=bot[i]>=0.85 and min(bl[y1],br[y1])>=0.5
+                            nxt=any(top[yy]>=0.8 and min(tl[yy],tr[yy])>=0.4 for yy in range(y1+8,min(H,y1+31)))
+                            strongb=(bot[i]>=0.85 and min(bl[y1],br[y1])>=0.5 and nxt) or (bot[i]>=0.9 and min(bl[y1],br[y1])>=0.7)
                             strongt=top[y0]>=0.85 and min(tl[y0],tr[y0])>=0.5
-                            endok=notch(y1)<=0.4 or strongb or y1>=cb-25
-                            begok=notch(y0)<=0.4 or strongt or y0<=ya+25
+                            endok=notch(y1)<=0.4 or gap2(y1-3,y1+11) or strongb or y1>=cb-25
+                            begok=notch(y0)<=0.4 or gap2(y0-10,y0+4) or strongt or y0<=ya+25
                             sm,so=(sr,sl) if hi_==0 else (sl,sr)
+                            eb=y1>=cb-25 or mcorner(y1,True); et=y0<=ya+25 or mcorner(y0,False)
+                            if DBG and DBG[0]<=x0<=DBG[1] and DBG[2]<=y0<=DBG[3] and y1>DBG[4]: print('dbg',x0,x1,y0,y1,'eb',eb,'et',et,'nb',[round(notch(y1+d),2) for d in range(0,9,2)],'endok',endok,'begok',begok,'sm',round(sm,2),round(so,2),'gi',round(gi,2))
+                            if y1-y0<1.3*pitch and not (eb and et): continue
+                            if not ((eb or gap2(y1-3,y1+11)) and (et or gap2(y0-10,y0+4))): continue
                             if endok and begok and sm>=0.6 and so>=0.3 and gi<=0.5:
+                                if y1-y0<1.3*pitch and min(tl[y0],tr[y0],bl[y1],br[y1])<shortcor: continue  # 单字短框：四角都要像样
                                 tot=float(top[y0]+bot[i]+lef[i]+rig[i]+(tl[y0]+tr[y0]+bl[y1]+br[y1])/4)
                                 ks=(int(tlk[y0]),int(trk[y0]),int(brk[y1]),int(blk[y1]))
-                                found.append((tot,x0,int(y0),x1,y1,ks)); break
+                                # 框尾只靠中缝断口（无连角）且中缝线在下面接着走、下面又没有新框帽 → 暂定，继续往下找
+                                tent=False
+                                if not eb and y1<cb-45 and S.vcov(xl,y1+8,y1+40)>=0.6:
+                                    if not any(top[yy]>=0.75 and mcorner(yy,False) for yy in range(y1+6,min(H-30,y1+36),2)): tent=True
+                                found.append((tot,x0,int(y0),x1,y1,ks,not tent,hi_))
+                                if not tent: break
+    def ov(f,k): return not(f[3]<k[1]+10 or f[1]>k[3]-10 or f[4]<k[2]+10 or f[2]>k[4]-10)
     found.sort(key=lambda t:-t[0]); keep=[]
     for f in found:
-        if any(not(f[3]<k[1]+10 or f[1]>k[3]-10 or f[4]<k[2]+10 or f[2]>k[4]-10) for k in keep): continue
-        keep.append(f)
+        if f[6] and not any(ov(f,k) for k in keep): keep.append(f)
+    for f in found:   # 暂定的：另一半此处正有框（共用中缝线）才收
+        if f[6] or any(ov(f,k) for k in keep): continue
+        xm=f[3] if f[7]==0 else f[1]
+        if any(k[6] and k[7]!=f[7] and abs((k[1] if k[7]==1 else k[3])-xm)<=12 and k[2]<f[4]+20<k[4] for k in keep): keep.append(f)
+    # 镜像误报：另一半的框借了同一条中缝线和界行，上下沿又相近 → 留分高的
+    drop=set()
+    for i,f in enumerate(keep):
+        for j,k in enumerate(keep):
+            if i==j or f[7]==k[7]: continue
+            xmf=f[3] if f[7]==0 else f[1]; xmk=k[3] if k[7]==0 else k[1]
+            if abs(xmf-xmk)>12: continue
+            ovl=min(f[4],k[4])-max(f[2],k[2])
+            if ovl>=0.6*min(f[4]-f[2],k[4]-k[2]) and abs(f[2]-k[2])<60 and abs(f[4]-k[4])<60 and k[0]-f[0]>=0.3: drop.add(i)
+    keep=[k for i,k in enumerate(keep) if i not in drop]
     return [dict(x0=k[1],y0=k[2],x1=k[3],y1=k[4],ks=k[5],c=max(k[5]),score=round(k[0],2),n=round((k[4]-k[2])/pitch,2)) for k in keep]
 def outline(f):
     x0,y0,x1,y1=f['x0'],f['y0'],f['x1'],f['y1']; a,b,c,d=f.get('ks',(f['c'],)*4)
