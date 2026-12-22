@@ -5,4 +5,4 @@ id: 988mhdsvsz
 # 12-07 冷启动：借全唐文（嘉庆内府刻本，同为清内府宋体）人裁＋看图确认刻例，只作备选。
 glyph_lib:
   borrow:
-    - {from: 995ejelvk0, scope: human+auto}
+    - {from: 995ejelvk0, scope: human}   # 12-18 改：GM4 查全唐文 auto 条目84%只过字体模板首位核验、无人看图，不干净；只借人裁 12444 例
