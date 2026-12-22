@@ -6,3 +6,11 @@ id: 988mhdsvsz
 glyph_lib:
   borrow:
     - {from: 995ejelvk0, scope: human}   # 12-18 改：GM4 查全唐文 auto 条目84%只过字体模板首位核验、无人看图，不干净；只借人裁 12444 例
+
+# 标注层（圈／书名框）：人看过图的册，cv 找到的框一律进标注层（manager ≥ 含 #2384 的版本；12-22 KX）。
+# weak 框、低分圈、圈内没认成数字的圈都标，a→b 跨行续框收进 parts；not_frames 是看图判定不是框的格（假圈）。
+# 第3册换包后看图再补 not_frames。
+annotation:
+  keep_all_frames: true
+  not_frames:
+    - "04:109:6:24b"
