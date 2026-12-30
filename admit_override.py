@@ -13,6 +13,7 @@
 - R4_nf_ref_ocr_hi    : `near_form_guard` 且 `ref == OCR` 且 `OCR >= 0.80`（实测 30/30 = 100%）
 - R5_rg_ocr_lib_hi    : `ref_gap` 且 `OCR == lib` 且 `OCR >= 0.80` 且 `lib >= 0.90`（实测 10/10 = 100%）
 - R6_rod_ref_ocr_hi   : `ref_ocr_diff` 且 `ref == OCR` 且 `OCR >= 0.80`（剔除双小注并格后 27/27 = 100%）
+- R7_numeral_header_shift : 大字头（`w>=120, h>=120`）因画数分隔条被切导致 `ref ∈ {一..十}` 错位时，若 OCR 为 Ext-B+（`ord>=0x20000`）且 `OCR >= 0.92` 则采信 OCR（Vol 05 实测 32/32 = 100.0%，避开 05:65:8:6 圈码误读 BMP「示」）
 
 红线排除（永不通过本脚本自动放行）：
 1. `夶` / `𡘋` / `𠀤`、`刊` / `刋`、`絕` / `絶`；
@@ -27,6 +28,7 @@ from functools import lru_cache
 from pathlib import Path
 
 PLACEHOLDERS = frozenset({"", "□", "〓", "?", "？", "\ufffd"})
+STROKE_NUMERALS = frozenset("一二三四五六七八九十")
 BLOCKED_CHARS = frozenset({"夶", "𡘋", "𠀤"})
 BLOCKED_PAIRS = frozenset({
     frozenset(("刊", "刋")),
@@ -168,5 +170,23 @@ def apply(ctx, page: int, candidates: list[dict], info: dict) -> dict[str, dict]
             if not _is_blocked(ref, lib_ch):
                 out[cid] = {"char": ref, "rule": "R6_rod_ref_ocr_hi", "note": f"ocr={ocr_p:.2f}"}
                 continue
+
+        # R7: 大字头画数分隔条被切后 align_ref 误抓画数数字（一..十），仅信 Ext-B+ 高分 OCR
+        # （避开圈码画数如 05:65:8:6 被误读为 BMP「示」；Vol 05 实测 32/32 = 100.0%）
+        box = c.get("box")
+        if (
+            ref in STROKE_NUMERALS
+            and ocr_ch
+            and len(ocr_ch) == 1
+            and ord(ocr_ch) >= 0x20000
+            and ocr_p >= 0.92
+            and box
+            and len(box) == 4
+            and (box[2] or 0) >= 120
+            and (box[3] or 0) >= 120
+            and not _is_blocked(ocr_ch, lib_ch)
+        ):
+            out[cid] = {"char": ocr_ch, "rule": "R7_numeral_header_shift", "note": f"ref={ref},ocr={ocr_p:.2f}"}
+            continue
 
     return out
