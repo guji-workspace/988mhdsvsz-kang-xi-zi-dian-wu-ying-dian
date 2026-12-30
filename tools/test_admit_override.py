@@ -40,9 +40,15 @@ def test_rules_and_redlines():
         {"id": "05:1:1:14", "ref": "刊", "ref_hint": "", "ocr": [["刊", 0.99]], "lib": [["刋", 0.99]], "box": [0, 0, 80, 80], "evidence": {"pending_reason": "variant_pair"}},
         # BLOCKED: low OCR
         {"id": "05:1:1:15", "ref": "平", "ref_hint": "", "ocr": [["平", 0.61]], "lib": [["牛", 0.95]], "box": [0, 0, 80, 80], "evidence": {"pending_reason": "ref_ocr_diff"}},
+        # R7: numeral header shift on Ext-B+ big headword -> admit OCR
+        {"id": "05:65:7:7", "ref": "七", "ref_hint": "", "ocr": [["𠘢", 0.9967]], "lib": [], "box": [0, 0, 155, 153], "evidence": {"pending_reason": "ref_ocr_diff"}},
+        # R7 BLOCKED: circled stroke-count header misread as BMP 示
+        {"id": "05:65:8:6", "ref": "二", "ref_hint": "", "ocr": [["示", 0.9565]], "lib": [], "box": [0, 0, 152, 145], "evidence": {"pending_reason": "ref_ocr_diff"}},
+        # R7 BLOCKED: small jiazhu box (not big headword)
+        {"id": "05:1:1:18", "ref": "七", "ref_hint": "", "ocr": [["𠘢", 0.99]], "lib": [], "box": [0, 0, 75, 75], "evidence": {"pending_reason": "ref_ocr_diff"}},
     ]
     res = mod.apply(None, 1, cands, {"sha": "test"})
-    assert set(res.keys()) == {f"05:1:1:{i}" for i in (1, 2, 3, 4, 6, 7, 8, 9)}, res
+    assert set(res.keys()) == {f"05:1:1:{i}" for i in (1, 2, 3, 4, 6, 7, 8, 9)} | {"05:65:7:7"}, res
     assert res["05:1:1:1"]["rule"] == "R0_hint_ocr_agree"
     assert res["05:1:1:2"]["rule"] == "R0b_no_ref_ocr_high"
     assert res["05:1:1:3"]["char"] == "黃" and res["05:1:1:3"]["rule"] == "R1_vp_ocr_lib"
@@ -51,7 +57,8 @@ def test_rules_and_redlines():
     assert res["05:1:1:7"]["char"] == "冃" and res["05:1:1:7"]["rule"] == "R4_nf_ref_ocr_hi"
     assert res["05:1:1:8"]["char"] == "匚" and res["05:1:1:8"]["rule"] == "R5_rg_ocr_lib_hi"
     assert res["05:1:1:9"]["char"] == "沉" and res["05:1:1:9"]["rule"] == "R6_rod_ref_ocr_hi"
-    print("OK: all 8 rules pass, all 7 redlines blocked!")
+    assert res["05:65:7:7"]["char"] == "𠘢" and res["05:65:7:7"]["rule"] == "R7_numeral_header_shift"
+    print("OK: all 9 rules pass, all 9 redlines blocked!")
 
 
 if __name__ == "__main__":
