@@ -1,0 +1,39 @@
+id: "03"
+title: 康熙字典 第03冊（哈佛燕京藏 v.3）
+raw_dir: data_full/03
+raw_pattern: "{page}.png"
+source_rev: 1
+references:
+  - file: kx_wyg_kanripo_v03.txt
+    label: kanripo-wyg
+    form: text
+    punct: none
+    script: trad
+    accuracy: low
+    accuracy_evidence: "未量；Kanripo KR1j0048 文淵閣四庫本（非殿本），补字码 KR1098 记 𠀤，查不到的记 〓（约 0.3%）"
+  - file: kx_cd_tongwen_v03.txt
+    label: 同文书局光盘版
+    form: text
+    punct: none
+    script: trad
+    accuracy: mid
+    use: fill           # 只补主参校本无字的位置；字形忠实图形、与殿本订正处可能不同，故只作内部补缺证人（12-17 KX）
+    accuracy_evidence: "UniHan KANGXI 1.0 光盘（同文书局石印本谱系，道光修订）；03 册 107 格 ref_gap 里 W 给字 39 格，人裁格上与图一致 75–77%；授权未查清，不进发布物"
+corpus: 5
+glyph_pin: 4           # 12-23 GM2：钉 g4（退样本、换图、来路改正、改键后；排除21：待放行10＋用户人裁待复看4＋g3留7；换图后的正7放回）。04 仍 g3，不动
+cv_version: "0.12.11"   # 12-22 GM4：升 0.12.11（含 circle_recall）；原 0.11.30（12-18 KX 圈内读字）
+# page_switches：12-22 GM4 撤掉（原 44 页只开圈不开书名框）；改书层整册开圈＋书名框＋召回＋几何＋圈二遍（康熙专用，与第4册一致）
+dev_set: [12, 14, 30, 50, 80]
+period_prior: 92           # 小字行距；v03 p12/14/30/50/80 实测 92–95px，别册未量先沿用
+col_pitch: 192             # 版框内宽约 1540px／8 大列（v03 实测）
+page_kinds:
+  roster: ["9-10"]   # 卷首部首目錄（大字「X部」短列；外部参考切分无注文行＋看图）
+  cover: [1, 88]   # 前后书衣（12-07 全书普查看图）
+params:
+  align_ref:
+    page_fill: 3          # 补缺本文字流补缺（cv f4fdcf3；03 册试跑 #28328 新放 26 格看图全对、无退步）
+  char_decide:
+    symbol_shape_gap: true  # 参校位无字时判形独立作证放行 ○（cv PR #2824，v0.11.27+；KX 第3册 14 格圈号，参校本此位缺、库首位巴/說/爲 等零散字）
+  cell_shrink:
+    frame_detect: {circle: true, shuming: true, ring_read: true, manual_cols: true, recall: true, geometry: true, circle_recall: true}   # 12-22 GM4：整册开圈＋书名框（如「韻」「補」小八角框）＋召回＋几何；圈二遍找回细淡偏心圈（58:5:11 十三），读不出或<0.6 分的圈不进标注层、留给判字卡确认
+    side_rule_trim: {lost_bar: 0}   # v0.12.11 起 lost_bar 缺省开，已发布册先关，保持旧行为

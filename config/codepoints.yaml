@@ -1,0 +1,5 @@
+# 本书码位归一表 {另一码位: 本书码位}；先取 book-text scripts/codepoints.json 的 default（真归一，所有书生效）。KX 12-10
+codepoints:
+  别: 別
+  晩: 晚
+  屛: 屏

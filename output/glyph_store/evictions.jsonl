@@ -1,0 +1,238 @@
+{"at": "2026-12-25T02:26:40+00:00", "char": "上", "instance_id": "v2:03:10:2:1", "reason": null}
+{"at": "2026-12-20T20:54:01+00:00", "char": "丙", "instance_id": "v2:03:11:6:11a", "reason": null}
+{"at": "2026-12-23T02:05:56+00:00", "char": "推", "instance_id": "v2:03:11:6:4a", "reason": "rekey:rekey-p51-1222:batch1-9.tsv:rekey->v2:03:11:6:5a"}
+{"at": "2026-12-23T02:06:01+00:00", "char": "舍", "instance_id": "v2:03:11:7:11a", "reason": "rekey:rekey-03b-1223:b2.tsv:rekey->v2:03:11:7:12a"}
+{"at": "2026-12-23T02:06:01+00:00", "char": "遵", "instance_id": "v2:03:11:7:14a", "reason": "rekey:rekey-03b-1223:b2.tsv:rekey->v2:03:11:7:15a"}
+{"at": "2026-12-23T02:05:56+00:00", "char": "答", "instance_id": "v2:03:11:7:2a", "reason": "rekey:rekey-p51-1222:batch1-9.tsv:rekey->v2:03:11:7:3a"}
+{"at": "2026-12-23T02:05:58+00:00", "char": "貞", "instance_id": "v2:03:11:7:6b", "reason": "rekey:rekey-park3b-1223:park-rong-zhen.tsv:park->v2~r3314255~03~11~7~6b"}
+{"at": "2026-12-23T02:06:01+00:00", "char": "竊", "instance_id": "v2:03:11:7:7a", "reason": "rekey:rekey-03b-1223:b2.tsv:rekey->v2:03:11:7:8a"}
+{"at": "2026-12-23T02:06:01+00:00", "char": "願", "instance_id": "v2:03:11:7:8a", "reason": "rekey:rekey-03b-1223:b2.tsv:rekey->v2:03:11:7:9a"}
+{"at": "2026-12-23T00:44:08+00:00", "char": "爲", "instance_id": "v2:03:15:1:4b", "reason": "只退样本 kx-evict-srcvoid-1222"}
+{"at": "2026-12-25T02:26:39+00:00", "char": "乘", "instance_id": "v2:03:15:3:20b", "reason": null}
+{"at": "2026-12-25T00:33:14+00:00", "char": "飲", "instance_id": "v2:03:16:1:24b", "reason": "只退样本 gm2-kx18-飮飲证据不够-1225"}
+{"at": "2026-12-23T05:36:33+00:00", "char": "㑹", "instance_id": "v2:03:17:5:6a", "reason": "只退样本 gm2-kx18-1223"}
+{"at": "2026-12-23T13:02:15+00:00", "char": null, "instance_id": "v2:03:17:5:6a", "reason": null}
+{"at": "2026-12-25T13:26:09+00:00", "char": "慎", "instance_id": "v2:03:17:6:20a", "reason": "只退样本 kx-retire6-1225"}
+{"at": "2026-12-23T00:44:08+00:00", "char": "乘", "instance_id": "v2:03:17:8:9a", "reason": "只退样本 kx-evict-srcvoid-1222"}
+{"at": "2026-12-23T00:44:08+00:00", "char": "堰", "instance_id": "v2:03:19:2:14b", "reason": "只退样本 kx-evict-srcvoid-1222"}
+{"at": "2026-12-26T15:55:21+00:00", "char": "飬", "instance_id": "v2:03:19:3:13a", "reason": "GM2 12-26 图是「養」标「飬」（用户字审页票不动，KX 挂待审；CV0 同意停参照） gm2-kangxi-fei-CV3看图是養-1226"}
+{"at": "2026-12-25T03:33:30+00:00", "char": "𥙷", "instance_id": "v2:03:19:8:20a", "reason": null}
+{"at": "2026-12-22T13:39:56+00:00", "char": "兹", "instance_id": "v2:03:20:1:20b", "reason": null}
+{"at": "2026-12-23T01:08:51+00:00", "char": "茲", "instance_id": "v2:03:20:1:20b", "reason": "只退样本 kx-evict-srcvoid-1222b"}
+{"at": "2026-12-10T03:25:54+00:00", "char": "丕", "instance_id": "v2:03:20:4:1a", "reason": "KX 12-10：字块缺底横（切分把丕底横切掉），库里看是「不」，把 94 格不拉成丕；字本身仍是丕，只撤这张图"}
+{"at": "2026-12-23T00:44:08+00:00", "char": "遠", "instance_id": "v2:03:20:4:9a", "reason": "只退样本 kx-evict-srcvoid-1222"}
+{"at": "2026-12-25T03:33:30+00:00", "char": "𥙷", "instance_id": "v2:03:20:5:10a", "reason": null}
+{"at": "2026-12-10T03:25:54+00:00", "char": "丕", "instance_id": "v2:03:20:5:2a", "reason": "KX 12-10：字块缺底横（切分把丕底横切掉），库里看是「不」，把 94 格不拉成丕；字本身仍是丕，只撤这张图"}
+{"at": "2026-12-23T00:44:08+00:00", "char": "音", "instance_id": "v2:03:20:8:24b", "reason": "只退样本 kx-evict-srcvoid-1222"}
+{"at": "2026-12-23T00:44:08+00:00", "char": "彙", "instance_id": "v2:03:21:4:24b", "reason": "只退样本 kx-evict-srcvoid-1222"}
+{"at": "2026-12-23T00:44:08+00:00", "char": "註", "instance_id": "v2:03:21:8:24b", "reason": "只退样本 kx-evict-srcvoid-1222"}
+{"at": "2026-12-25T02:26:39+00:00", "char": "即", "instance_id": "v2:03:22:2:24b", "reason": null}
+{"at": "2026-12-23T05:36:33+00:00", "char": "上", "instance_id": "v2:03:22:5:11b", "reason": "只退样本 gm2-kx18-1223"}
+{"at": "2026-12-10T03:25:54+00:00", "char": "丕", "instance_id": "v2:03:22:8:1b", "reason": "KX 12-10：字块缺底横（切分把丕底横切掉），库里看是「不」，把 94 格不拉成丕；字本身仍是丕，只撤这张图"}
+{"at": "2026-12-10T03:25:54+00:00", "char": "丕", "instance_id": "v2:03:23:1:15b", "reason": "KX 12-10：字块缺底横（切分把丕底横切掉），库里看是「不」，把 94 格不拉成丕；字本身仍是丕，只撤这张图"}
+{"at": "2026-12-23T00:44:08+00:00", "char": "九", "instance_id": "v2:03:24:5:18a", "reason": "只退样本 kx-evict-srcvoid-1222"}
+{"at": "2026-12-17T22:02:52+00:00", "char": "大", "instance_id": "v2:03:24:6:3a", "reason": null}
+{"at": "2026-12-23T00:44:08+00:00", "char": "九", "instance_id": "v2:03:25:2:11a", "reason": "只退样本 kx-evict-srcvoid-1222"}
+{"at": "2026-12-23T00:44:08+00:00", "char": "懷", "instance_id": "v2:03:25:2:12a", "reason": "只退样本 kx-evict-srcvoid-1222"}
+{"at": "2026-12-23T00:44:08+00:00", "char": "九", "instance_id": "v2:03:26:2:15a", "reason": "只退样本 kx-evict-srcvoid-1222"}
+{"at": "2026-12-23T00:44:08+00:00", "char": "承", "instance_id": "v2:03:26:3:24a", "reason": "只退样本 kx-evict-srcvoid-1222"}
+{"at": "2026-12-23T00:44:08+00:00", "char": "音", "instance_id": "v2:03:26:7:20b", "reason": "只退样本 kx-evict-srcvoid-1222"}
+{"at": "2026-12-23T00:44:08+00:00", "char": "音", "instance_id": "v2:03:26:7:21b", "reason": "只退样本 kx-evict-srcvoid-1222"}
+{"at": "2026-12-25T02:26:39+00:00", "char": "户", "instance_id": "v2:03:26:8:10b", "reason": null}
+{"at": "2026-12-23T00:44:08+00:00", "char": "劉", "instance_id": "v2:03:29:4:4b", "reason": "只退样本 kx-evict-srcvoid-1222"}
+{"at": "2026-12-25T13:26:09+00:00", "char": "卜", "instance_id": "v2:03:29:4:7", "reason": "只退样本 kx-retire6-1225"}
+{"at": "2026-12-23T00:44:08+00:00", "char": "乘", "instance_id": "v2:03:29:7:4b", "reason": "只退样本 kx-evict-srcvoid-1222"}
+{"at": "2026-12-23T00:44:08+00:00", "char": "乘", "instance_id": "v2:03:29:8:3a", "reason": "只退样本 kx-evict-srcvoid-1222"}
+{"at": "2026-12-20T20:54:01+00:00", "char": "二", "instance_id": "v2:03:30:1:10b", "reason": null}
+{"at": "2026-12-25T02:26:39+00:00", "char": "即", "instance_id": "v2:03:30:2:9a", "reason": null}
+{"at": "2026-12-22T20:37:39+00:00", "char": "本", "instance_id": "v2:03:30:5:24b", "reason": null}
+{"at": "2026-12-23T00:44:08+00:00", "char": "搜", "instance_id": "v2:03:30:6:15b", "reason": "只退样本 kx-evict-srcvoid-1222"}
+{"at": "2026-12-25T02:26:40+00:00", "char": "偽", "instance_id": "v2:03:30:8:16a", "reason": null}
+{"at": "2026-12-23T05:36:33+00:00", "char": "秋", "instance_id": "v2:03:31:3:18a", "reason": "只退样本 gm2-kx18-1223"}
+{"at": "2026-12-20T20:54:01+00:00", "char": "丙", "instance_id": "v2:03:31:4:18a", "reason": null}
+{"at": "2026-12-23T00:44:08+00:00", "char": "戟", "instance_id": "v2:03:33:3:5a", "reason": "只退样本 kx-evict-srcvoid-1222"}
+{"at": "2026-12-23T05:36:33+00:00", "char": "即", "instance_id": "v2:03:34:3:10a", "reason": "只退样本 gm2-kx18-1223"}
+{"at": "2026-12-25T13:26:09+00:00", "char": "换", "instance_id": "v2:03:34:6:4a", "reason": "只退样本 kx-retire6-1225"}
+{"at": "2026-12-23T00:44:08+00:00", "char": "止", "instance_id": "v2:03:37:2:19a", "reason": "只退样本 kx-evict-srcvoid-1222"}
+{"at": "2026-12-23T00:44:08+00:00", "char": "九", "instance_id": "v2:03:37:6:20a", "reason": "只退样本 kx-evict-srcvoid-1222"}
+{"at": "2026-12-27T09:27:38+00:00", "char": "丸", "instance_id": "v2:03:37:7:2a", "reason": null}
+{"at": "2026-12-27T09:27:38+00:00", "char": "丸", "instance_id": "v2:03:37:7:6a", "reason": null}
+{"at": "2026-12-25T02:26:40+00:00", "char": "偽", "instance_id": "v2:03:38:7:24a", "reason": null}
+{"at": "2026-12-17T22:02:52+00:00", "char": "九", "instance_id": "v2:03:39:1:24b", "reason": null}
+{"at": "2026-12-23T00:44:08+00:00", "char": "氏", "instance_id": "v2:03:39:5:9a", "reason": "只退样本 kx-evict-srcvoid-1222"}
+{"at": "2026-12-23T02:06:03+00:00", "char": "發", "instance_id": "v2:03:39:8:20a", "reason": "rekey:rekey-03c-1223:b3-fa.tsv:rekey->v2:03:39:8:21a"}
+{"at": "2026-12-23T02:05:58+00:00", "char": "榮", "instance_id": "v2:03:39:8:21a", "reason": "rekey:rekey-park3b-1223:park-rong-zhen.tsv:park->v2~r3314255~03~39~8~21a"}
+{"at": "2026-12-23T00:44:08+00:00", "char": "粟", "instance_id": "v2:03:40:1:4a", "reason": "只退样本 kx-evict-srcvoid-1222"}
+{"at": "2026-12-23T05:36:33+00:00", "char": "即", "instance_id": "v2:03:40:6:22a", "reason": "只退样本 gm2-kx18-1223"}
+{"at": "2026-12-23T00:41:55+00:00", "char": "𡨥", "instance_id": "v2:03:42:4:20b", "reason": "只退样本 kx-evict-srcvoid-1222"}
+{"at": "2026-12-22T13:39:56+00:00", "char": "兹", "instance_id": "v2:03:42:5:15b", "reason": null}
+{"at": "2026-12-23T01:08:51+00:00", "char": "茲", "instance_id": "v2:03:42:5:15b", "reason": "只退样本 kx-evict-srcvoid-1222b"}
+{"at": "2026-12-23T00:44:08+00:00", "char": "止", "instance_id": "v2:03:43:1:17a", "reason": "只退样本 kx-evict-srcvoid-1222"}
+{"at": "2026-12-23T00:44:08+00:00", "char": "欵", "instance_id": "v2:03:43:4:19b", "reason": "只退样本 kx-evict-srcvoid-1222"}
+{"at": "2026-12-23T00:44:08+00:00", "char": "欵", "instance_id": "v2:03:43:6:16a", "reason": "只退样本 kx-evict-srcvoid-1222"}
+{"at": "2026-12-23T00:44:08+00:00", "char": "晉", "instance_id": "v2:03:43:6:24b", "reason": "只退样本 kx-evict-srcvoid-1222"}
+{"at": "2026-12-23T00:44:08+00:00", "char": "欵", "instance_id": "v2:03:43:7:2a", "reason": "只退样本 kx-evict-srcvoid-1222"}
+{"at": "2026-12-23T00:44:08+00:00", "char": "爲", "instance_id": "v2:03:44:6:1b", "reason": "只退样本 kx-evict-srcvoid-1222"}
+{"at": "2026-12-23T00:44:08+00:00", "char": "尼", "instance_id": "v2:03:44:6:3a", "reason": "只退样本 kx-evict-srcvoid-1222"}
+{"at": "2026-12-23T00:44:08+00:00", "char": "春", "instance_id": "v2:03:46:4:6b", "reason": "只退样本 kx-evict-srcvoid-1222"}
+{"at": "2026-12-10T05:04:48+00:00", "char": "嗚", "instance_id": "v2:03:46:5:1b", "reason": null}
+{"at": "2026-12-23T00:44:08+00:00", "char": "市", "instance_id": "v2:03:46:6:7a", "reason": "只退样本 kx-evict-srcvoid-1222"}
+{"at": "2026-12-23T00:44:08+00:00", "char": "策", "instance_id": "v2:03:46:8:1b", "reason": "只退样本 kx-evict-srcvoid-1222"}
+{"at": "2026-12-23T00:44:08+00:00", "char": "晉", "instance_id": "v2:03:47:6:18b", "reason": "只退样本 kx-evict-srcvoid-1222"}
+{"at": "2026-12-17T22:02:51+00:00", "char": "勇", "instance_id": "v2:03:48:3:16a", "reason": null}
+{"at": "2026-12-17T22:02:51+00:00", "char": "勇", "instance_id": "v2:03:48:4:21b", "reason": null}
+{"at": "2026-12-23T00:44:08+00:00", "char": "勇", "instance_id": "v2:03:48:7:12a", "reason": "只退样本 kx-evict-srcvoid-1222"}
+{"at": "2026-12-25T00:50:17+00:00", "char": "増", "instance_id": "v2:03:49:3:21", "reason": null}
+{"at": "2026-12-23T00:44:08+00:00", "char": "木", "instance_id": "v2:03:49:4:3b", "reason": "只退样本 kx-evict-srcvoid-1222"}
+{"at": "2026-12-23T00:44:08+00:00", "char": "揚", "instance_id": "v2:03:50:1:1a", "reason": "只退样本 kx-evict-srcvoid-1222"}
+{"at": "2026-12-22T18:17:34+00:00", "char": "晋", "instance_id": "v2:03:50:2:15b", "reason": null}
+{"at": "2026-12-23T01:08:51+00:00", "char": "晉", "instance_id": "v2:03:50:2:15b", "reason": "只退样本 kx-evict-srcvoid-1222b"}
+{"at": "2026-12-24T07:45:54+00:00", "char": "晉", "instance_id": "v2:03:50:2:15b", "reason": "只退样本 kx-evict-jin-1224"}
+{"at": "2026-12-10T05:04:50+00:00", "char": "晋", "instance_id": "v2:03:50:2:7b", "reason": null}
+{"at": "2026-12-23T01:08:51+00:00", "char": "晉", "instance_id": "v2:03:50:2:7b", "reason": "只退样本 kx-evict-srcvoid-1222b"}
+{"at": "2026-12-23T00:44:08+00:00", "char": "去", "instance_id": "v2:03:50:4:19b", "reason": "只退样本 kx-evict-srcvoid-1222"}
+{"at": "2026-12-23T00:44:08+00:00", "char": "音", "instance_id": "v2:03:50:5:2b", "reason": "只退样本 kx-evict-srcvoid-1222"}
+{"at": "2026-12-17T22:04:45+00:00", "char": "乃", "instance_id": "v2:03:50:6:1", "reason": null}
+{"at": "2026-12-23T00:44:08+00:00", "char": "邊", "instance_id": "v2:03:50:6:2b", "reason": "只退样本 kx-evict-srcvoid-1222"}
+{"at": "2026-12-23T00:44:08+00:00", "char": "木", "instance_id": "v2:03:51:2:6b", "reason": "只退样本 kx-evict-srcvoid-1222"}
+{"at": "2026-12-23T02:05:56+00:00", "char": "主", "instance_id": "v2:03:51:3:17b", "reason": "rekey:rekey-p51-1222:batch1-9.tsv:rekey->v2:03:51:3:16b"}
+{"at": "2026-12-23T02:05:56+00:00", "char": "方", "instance_id": "v2:03:51:3:20b", "reason": "rekey:rekey-p51-1222:batch1-9.tsv:rekey->v2:03:51:3:19b"}
+{"at": "2026-12-22T18:29:02+00:00", "char": "之", "instance_id": "v2:03:51:3:22b", "reason": null}
+{"at": "2026-12-23T02:05:56+00:00", "char": "筆", "instance_id": "v2:03:51:3:23a", "reason": "rekey:rekey-p51-1222:batch1-9.tsv:rekey->v2:03:51:3:22a"}
+{"at": "2026-12-23T01:57:32+00:00", "char": "止", "instance_id": "v2:03:51:3:23b", "reason": "rekey:rekey-park3-1223:park-zhi.tsv:park->v2~r3314235~03~51~3~23b"}
+{"at": "2026-12-23T02:06:01+00:00", "char": "輒", "instance_id": "v2:03:51:3:24b", "reason": "rekey:rekey-03b-1223:b2.tsv:rekey->v2:03:51:3:23b"}
+{"at": "2026-12-17T22:04:45+00:00", "char": "守", "instance_id": "v2:03:51:5:15b", "reason": null}
+{"at": "2026-12-22T18:29:02+00:00", "char": "篇", "instance_id": "v2:03:51:5:18a", "reason": null}
+{"at": "2026-12-23T02:05:56+00:00", "char": "世", "instance_id": "v2:03:51:5:18b", "reason": "rekey:rekey-p51-1222:batch1-9.tsv:rekey->v2:03:51:5:17b"}
+{"at": "2026-12-22T18:29:02+00:00", "char": "註", "instance_id": "v2:03:51:5:19a", "reason": null}
+{"at": "2026-12-22T18:29:03+00:00", "char": "天", "instance_id": "v2:03:51:5:20a", "reason": null}
+{"at": "2026-12-22T18:29:03+00:00", "char": "乙", "instance_id": "v2:03:51:5:21a", "reason": null}
+{"at": "2026-12-23T02:05:56+00:00", "char": "護", "instance_id": "v2:03:51:5:21b", "reason": "rekey:rekey-p51-1222:batch1-9.tsv:rekey->v2:03:51:5:20b"}
+{"at": "2026-12-22T18:29:03+00:00", "char": "謂", "instance_id": "v2:03:51:5:22a", "reason": null}
+{"at": "2026-12-23T02:05:56+00:00", "char": "軍", "instance_id": "v2:03:51:5:22b", "reason": "rekey:rekey-p51-1222:batch1-9.tsv:rekey->v2:03:51:5:21b"}
+{"at": "2026-12-22T18:29:03+00:00", "char": "湯", "instance_id": "v2:03:51:5:23a", "reason": null}
+{"at": "2026-12-23T00:44:08+00:00", "char": "其", "instance_id": "v2:03:51:5:24a", "reason": "只退样本 kx-evict-srcvoid-1222"}
+{"at": "2026-12-23T02:05:56+00:00", "char": "逸", "instance_id": "v2:03:51:5:24b", "reason": "rekey:rekey-p51-1222:batch1-9.tsv:rekey->v2:03:51:5:23b"}
+{"at": "2026-12-23T00:44:08+00:00", "char": "抽", "instance_id": "v2:03:52:1:5b", "reason": "只退样本 kx-evict-srcvoid-1222"}
+{"at": "2026-12-23T00:44:08+00:00", "char": "㑹", "instance_id": "v2:03:53:3:18a", "reason": "只退样本 kx-evict-srcvoid-1222"}
+{"at": "2026-12-23T02:47:46+00:00", "char": "為", "instance_id": "v2:03:53:3:1a", "reason": "只退样本 图为爲，标为誤 gm2-wei-1223"}
+{"at": "2026-12-25T13:26:09+00:00", "char": "儿", "instance_id": "v2:03:53:5:1", "reason": "只退样本 kx-retire6-1225"}
+{"at": "2026-12-23T00:44:08+00:00", "char": "晉", "instance_id": "v2:03:53:8:1b", "reason": "只退样本 kx-evict-srcvoid-1222"}
+{"at": "2026-12-17T22:02:51+00:00", "char": "玉", "instance_id": "v2:03:54:2:4a", "reason": null}
+{"at": "2026-12-17T22:02:51+00:00", "char": "天", "instance_id": "v2:03:55:6:22a", "reason": null}
+{"at": "2026-12-25T13:26:09+00:00", "char": "蜥", "instance_id": "v2:03:55:8:11b", "reason": "只退样本 kx-retire6-1225"}
+{"at": "2026-12-23T00:44:08+00:00", "char": "韻", "instance_id": "v2:03:55:8:24a", "reason": "只退样本 kx-evict-srcvoid-1222"}
+{"at": "2026-12-23T00:44:08+00:00", "char": "𠃲", "instance_id": "v2:03:56:3:1b", "reason": "只退样本 kx-evict-srcvoid-1222"}
+{"at": "2026-12-23T05:36:33+00:00", "char": "為", "instance_id": "v2:03:56:4:2b", "reason": "只退样本 gm2-kx18-1223"}
+{"at": "2026-12-23T00:44:08+00:00", "char": "贅", "instance_id": "v2:03:56:7:4a", "reason": "只退样本 kx-evict-srcvoid-1222"}
+{"at": "2026-12-23T00:44:08+00:00", "char": "鄭", "instance_id": "v2:03:56:7:6a", "reason": "只退样本 kx-evict-srcvoid-1222"}
+{"at": "2026-12-17T22:02:52+00:00", "char": "大", "instance_id": "v2:03:57:1:14b", "reason": null}
+{"at": "2026-12-23T00:44:08+00:00", "char": "亂", "instance_id": "v2:03:57:3:7b", "reason": "只退样本 kx-evict-srcvoid-1222"}
+{"at": "2026-12-10T02:49:37+00:00", "char": "丕", "instance_id": "v2:03:57:5:24b", "reason": null}
+{"at": "2026-12-23T05:36:33+00:00", "char": "地", "instance_id": "v2:03:57:6:19b", "reason": "只退样本 gm2-kx18-1223"}
+{"at": "2026-12-27T09:27:40+00:00", "char": "市", "instance_id": "v2:03:57:7:1a", "reason": null}
+{"at": "2026-12-27T09:27:40+00:00", "char": "睢", "instance_id": "v2:03:57:8:10a", "reason": null}
+{"at": "2026-12-25T03:33:31+00:00", "char": "𥙷", "instance_id": "v2:03:58:1:17a", "reason": null}
+{"at": "2026-12-25T03:33:31+00:00", "char": "掦", "instance_id": "v2:03:58:2:7a", "reason": null}
+{"at": "2026-12-23T00:44:08+00:00", "char": "𠄋", "instance_id": "v2:03:58:7:1b", "reason": "只退样本 kx-evict-srcvoid-1222"}
+{"at": "2026-12-23T05:36:33+00:00", "char": "毎", "instance_id": "v2:03:59:5:21a", "reason": "只退样本 gm2-kx18-1223"}
+{"at": "2026-12-23T12:51:20+00:00", "char": null, "instance_id": "v2:03:59:5:21a", "reason": null}
+{"at": "2026-12-23T00:44:08+00:00", "char": "計", "instance_id": "v2:03:59:7:2a", "reason": "只退样本 kx-evict-srcvoid-1222"}
+{"at": "2026-12-23T00:44:08+00:00", "char": "瀍", "instance_id": "v2:03:60:1:5b", "reason": "只退样本 kx-evict-srcvoid-1222"}
+{"at": "2026-12-17T22:02:52+00:00", "char": "大", "instance_id": "v2:03:60:7:12b", "reason": null}
+{"at": "2026-12-23T00:44:08+00:00", "char": "撞", "instance_id": "v2:03:60:8:1b", "reason": "只退样本 kx-evict-srcvoid-1222"}
+{"at": "2026-12-23T05:36:33+00:00", "char": "厚", "instance_id": "v2:03:61:2:20b", "reason": "只退样本 gm2-kx18-1223"}
+{"at": "2026-12-23T00:44:08+00:00", "char": "補", "instance_id": "v2:03:61:5:1a", "reason": "只退样本 kx-evict-srcvoid-1222"}
+{"at": "2026-12-23T12:52:02+00:00", "char": "鼠", "instance_id": "v2:03:61:6:22a", "reason": null}
+{"at": "2026-12-17T22:02:52+00:00", "char": "大", "instance_id": "v2:03:64:2:6a", "reason": null}
+{"at": "2026-12-17T22:02:52+00:00", "char": "謂", "instance_id": "v2:03:64:4:17b", "reason": null}
+{"at": "2026-12-23T02:47:46+00:00", "char": "為", "instance_id": "v2:03:65:3:2a", "reason": "只退样本 图为爲，标为誤 gm2-wei-1223"}
+{"at": "2026-12-23T00:44:08+00:00", "char": "爲", "instance_id": "v2:03:66:1:22a", "reason": "只退样本 kx-evict-srcvoid-1222"}
+{"at": "2026-12-27T09:27:42+00:00", "char": "太", "instance_id": "v2:03:66:1:6a", "reason": null}
+{"at": "2026-12-10T02:19:09+00:00", "char": "衡", "instance_id": "v2:03:66:5:5a", "reason": null}
+{"at": "2026-12-23T00:44:08+00:00", "char": "乘", "instance_id": "v2:03:67:4:14a", "reason": "只退样本 kx-evict-srcvoid-1222"}
+{"at": "2026-12-23T00:44:08+00:00", "char": "九", "instance_id": "v2:03:67:7:8a", "reason": "只退样本 kx-evict-srcvoid-1222"}
+{"at": "2026-12-23T05:36:33+00:00", "char": "雀", "instance_id": "v2:03:67:8:8b", "reason": "只退样本 gm2-kx18-1223"}
+{"at": "2026-12-23T00:44:08+00:00", "char": "三", "instance_id": "v2:03:68:3:18b", "reason": "只退样本 kx-evict-srcvoid-1222"}
+{"at": "2026-12-23T05:36:33+00:00", "char": "丼", "instance_id": "v2:03:68:3:9b", "reason": "只退样本 gm2-kx18-1223"}
+{"at": "2026-12-23T00:44:08+00:00", "char": "大", "instance_id": "v2:03:69:1:10a", "reason": "只退样本 kx-evict-srcvoid-1222"}
+{"at": "2026-12-23T00:44:08+00:00", "char": "𠄣", "instance_id": "v2:03:69:1:21b", "reason": "只退样本 kx-evict-srcvoid-1222"}
+{"at": "2026-12-23T00:44:08+00:00", "char": "𠄣", "instance_id": "v2:03:69:1:23a", "reason": "只退样本 kx-evict-srcvoid-1222"}
+{"at": "2026-12-23T00:45:51+00:00", "char": "亙", "instance_id": "v2:03:69:1:9b", "reason": "只退样本 kx-evict-1222-69-1-9b 刻例字与用户人裁不符"}
+{"at": "2026-12-23T12:45:09+00:00", "char": null, "instance_id": "v2:03:69:1:9b", "reason": null}
+{"at": "2026-12-23T00:44:08+00:00", "char": "𠄣", "instance_id": "v2:03:69:2:11a", "reason": "只退样本 kx-evict-srcvoid-1222"}
+{"at": "2026-12-23T00:44:08+00:00", "char": "𠄣", "instance_id": "v2:03:69:2:6a", "reason": "只退样本 kx-evict-srcvoid-1222"}
+{"at": "2026-12-25T13:26:09+00:00", "char": "恆", "instance_id": "v2:03:69:3:16a", "reason": "只退样本 kx-retire6-1225"}
+{"at": "2026-12-23T00:44:08+00:00", "char": "𠄣", "instance_id": "v2:03:69:5:15b", "reason": "只退样本 kx-evict-srcvoid-1222"}
+{"at": "2026-12-23T00:44:08+00:00", "char": "𠄣", "instance_id": "v2:03:69:6:4a", "reason": "只退样本 kx-evict-srcvoid-1222"}
+{"at": "2026-12-23T00:44:08+00:00", "char": "𠄤", "instance_id": "v2:03:69:7:16a", "reason": "只退样本 kx-evict-srcvoid-1222"}
+{"at": "2026-12-23T00:44:08+00:00", "char": "些", "instance_id": "v2:03:69:8:22", "reason": "只退样本 kx-evict-srcvoid-1222"}
+{"at": "2026-12-17T22:04:45+00:00", "char": null, "instance_id": "v2:03:71:1:4b", "reason": null}
+{"at": "2026-12-23T05:36:33+00:00", "char": "手", "instance_id": "v2:03:73:2:10b", "reason": "只退样本 gm2-kx18-1223"}
+{"at": "2026-12-23T00:44:08+00:00", "char": "爲", "instance_id": "v2:03:73:6:4b", "reason": "只退样本 kx-evict-srcvoid-1222"}
+{"at": "2026-12-23T00:44:08+00:00", "char": "己", "instance_id": "v2:03:75:3:13b", "reason": "只退样本 kx-evict-srcvoid-1222"}
+{"at": "2026-12-23T00:44:08+00:00", "char": "日", "instance_id": "v2:03:75:5:6a", "reason": "只退样本 kx-evict-srcvoid-1222"}
+{"at": "2026-12-23T00:44:08+00:00", "char": "尙", "instance_id": "v2:03:75:7:14a", "reason": "只退样本 kx-evict-srcvoid-1222"}
+{"at": "2026-12-10T05:04:57+00:00", "char": "閙", "instance_id": "v2:03:76:6:21b", "reason": null}
+{"at": "2026-12-23T00:44:08+00:00", "char": "九", "instance_id": "v2:03:77:4:5b", "reason": "只退样本 kx-evict-srcvoid-1222"}
+{"at": "2026-12-25T02:26:39+00:00", "char": "户", "instance_id": "v2:03:77:7:15b", "reason": null}
+{"at": "2026-12-25T02:26:39+00:00", "char": "即", "instance_id": "v2:03:78:8:1a", "reason": null}
+{"at": "2026-12-25T02:26:40+00:00", "char": "京", "instance_id": "v2:03:79:4:14", "reason": null}
+{"at": "2026-12-23T00:44:08+00:00", "char": "京", "instance_id": "v2:03:79:4:24a", "reason": "只退样本 kx-evict-srcvoid-1222"}
+{"at": "2026-12-23T05:36:33+00:00", "char": "即", "instance_id": "v2:03:79:7:21b", "reason": "只退样本 gm2-kx18-1223"}
+{"at": "2026-12-23T05:36:33+00:00", "char": "即", "instance_id": "v2:03:79:8:23a", "reason": "只退样本 gm2-kx18-1223"}
+{"at": "2026-12-23T00:44:08+00:00", "char": "享", "instance_id": "v2:03:80:3:4a", "reason": "只退样本 kx-evict-srcvoid-1222"}
+{"at": "2026-12-23T00:44:08+00:00", "char": "祖", "instance_id": "v2:03:81:2:5b", "reason": "只退样本 kx-evict-srcvoid-1222"}
+{"at": "2026-12-23T00:44:08+00:00", "char": "𠆂", "instance_id": "v2:03:81:4:2b", "reason": "只退样本 kx-evict-srcvoid-1222"}
+{"at": "2026-12-23T00:44:08+00:00", "char": "𠆌", "instance_id": "v2:03:81:5:17a", "reason": "只退样本 kx-evict-srcvoid-1222"}
+{"at": "2026-12-17T22:02:50+00:00", "char": "丿", "instance_id": "v2:03:9:8:1", "reason": null}
+{"at": "2026-12-23T00:44:08+00:00", "char": "閒", "instance_id": "v2:04:104:5:18a", "reason": "只退样本 kx-evict-srcvoid-1222"}
+{"at": "2026-12-23T00:44:08+00:00", "char": "閒", "instance_id": "v2:04:105:2:10b", "reason": "只退样本 kx-evict-srcvoid-1222"}
+{"at": "2026-12-26T00:56:49+00:00", "char": "暨", "instance_id": "v2:04:108:7:5a", "reason": null}
+{"at": "2026-12-23T05:36:33+00:00", "char": "教", "instance_id": "v2:04:109:8:10b", "reason": "只退样本 gm2-kx18-1223"}
+{"at": "2026-12-23T06:26:31+00:00", "char": null, "instance_id": "v2:04:109:8:10b", "reason": null}
+{"at": "2026-12-23T00:44:08+00:00", "char": "閒", "instance_id": "v2:04:119:6:15b", "reason": "只退样本 kx-evict-srcvoid-1222"}
+{"at": "2026-12-23T13:19:34+00:00", "char": null, "instance_id": "v2:04:119:6:15b", "reason": null}
+{"at": "2026-12-23T02:47:46+00:00", "char": "為", "instance_id": "v2:04:124:6:3b", "reason": "只退样本 图为爲，标为誤 gm2-wei-1223"}
+{"at": "2026-12-23T00:44:08+00:00", "char": "閒", "instance_id": "v2:04:128:5:3b", "reason": "只退样本 kx-evict-srcvoid-1222"}
+{"at": "2026-12-23T00:44:08+00:00", "char": "閒", "instance_id": "v2:04:131:1:18a", "reason": "只退样本 kx-evict-srcvoid-1222"}
+{"at": "2026-12-23T13:19:34+00:00", "char": null, "instance_id": "v2:04:131:1:18a", "reason": null}
+{"at": "2026-12-23T00:44:08+00:00", "char": "閒", "instance_id": "v2:04:133:3:17a", "reason": "只退样本 kx-evict-srcvoid-1222"}
+{"at": "2026-12-23T13:19:34+00:00", "char": null, "instance_id": "v2:04:133:3:17a", "reason": null}
+{"at": "2026-12-23T00:44:08+00:00", "char": "閒", "instance_id": "v2:04:136:4:21a", "reason": "只退样本 kx-evict-srcvoid-1222"}
+{"at": "2026-12-23T00:44:08+00:00", "char": "閒", "instance_id": "v2:04:139:1:12b", "reason": "只退样本 kx-evict-srcvoid-1222"}
+{"at": "2026-12-23T00:44:08+00:00", "char": "閒", "instance_id": "v2:04:144:2:16a", "reason": "只退样本 kx-evict-srcvoid-1222"}
+{"at": "2026-12-23T00:44:08+00:00", "char": "閒", "instance_id": "v2:04:18:2:3b", "reason": "只退样本 kx-evict-srcvoid-1222"}
+{"at": "2026-12-23T13:19:34+00:00", "char": null, "instance_id": "v2:04:18:2:3b", "reason": null}
+{"at": "2026-12-23T02:47:46+00:00", "char": "為", "instance_id": "v2:04:32:4:24b", "reason": "只退样本 图为爲，标为誤 gm2-wei-1223"}
+{"at": "2026-12-23T02:47:46+00:00", "char": "為", "instance_id": "v2:04:42:4:24b", "reason": "只退样本 图为爲，标为誤 gm2-wei-1223"}
+{"at": "2026-12-23T00:44:08+00:00", "char": "閒", "instance_id": "v2:04:50:7:8a", "reason": "只退样本 kx-evict-srcvoid-1222"}
+{"at": "2026-12-23T13:19:34+00:00", "char": null, "instance_id": "v2:04:50:7:8a", "reason": null}
+{"at": "2026-12-23T00:44:08+00:00", "char": "閒", "instance_id": "v2:04:53:5:13b", "reason": "只退样本 kx-evict-srcvoid-1222"}
+{"at": "2026-12-23T00:44:08+00:00", "char": "閒", "instance_id": "v2:04:53:7:3b", "reason": "只退样本 kx-evict-srcvoid-1222"}
+{"at": "2026-12-23T00:44:08+00:00", "char": "閒", "instance_id": "v2:04:61:3:16a", "reason": "只退样本 kx-evict-srcvoid-1222"}
+{"at": "2026-12-23T13:19:33+00:00", "char": null, "instance_id": "v2:04:61:3:16a", "reason": null}
+{"at": "2026-12-23T00:44:08+00:00", "char": "閒", "instance_id": "v2:04:61:4:14b", "reason": "只退样本 kx-evict-srcvoid-1222"}
+{"at": "2026-12-23T13:19:33+00:00", "char": null, "instance_id": "v2:04:61:4:14b", "reason": null}
+{"at": "2026-12-23T00:44:08+00:00", "char": "閒", "instance_id": "v2:04:62:7:22b", "reason": "只退样本 kx-evict-srcvoid-1222"}
+{"at": "2026-12-23T00:44:08+00:00", "char": "閒", "instance_id": "v2:04:64:6:12a", "reason": "只退样本 kx-evict-srcvoid-1222"}
+{"at": "2026-12-23T13:19:33+00:00", "char": null, "instance_id": "v2:04:64:6:12a", "reason": null}
+{"at": "2026-12-23T05:36:33+00:00", "char": "榖", "instance_id": "v2:04:65:3:14b", "reason": "只退样本 gm2-kx18-1223"}
+{"at": "2026-12-23T05:36:33+00:00", "char": "榖", "instance_id": "v2:04:65:4:2a", "reason": "只退样本 gm2-kx18-1223"}
+{"at": "2026-12-23T05:36:33+00:00", "char": "榖", "instance_id": "v2:04:65:4:8a", "reason": "只退样本 gm2-kx18-1223"}
+{"at": "2026-12-23T00:44:08+00:00", "char": "閒", "instance_id": "v2:04:65:8:5a", "reason": "只退样本 kx-evict-srcvoid-1222"}
+{"at": "2026-12-23T13:19:33+00:00", "char": null, "instance_id": "v2:04:65:8:5a", "reason": null}
+{"at": "2026-12-23T00:44:08+00:00", "char": "閒", "instance_id": "v2:04:67:1:21b", "reason": "只退样本 kx-evict-srcvoid-1222"}
+{"at": "2026-12-23T00:44:08+00:00", "char": "閒", "instance_id": "v2:04:70:3:22a", "reason": "只退样本 kx-evict-srcvoid-1222"}
+{"at": "2026-12-23T00:44:08+00:00", "char": "閒", "instance_id": "v2:04:71:6:13a", "reason": "只退样本 kx-evict-srcvoid-1222"}
+{"at": "2026-12-23T13:19:33+00:00", "char": null, "instance_id": "v2:04:71:6:13a", "reason": null}
+{"at": "2026-12-23T00:44:08+00:00", "char": "閒", "instance_id": "v2:04:73:8:12a", "reason": "只退样本 kx-evict-srcvoid-1222"}
+{"at": "2026-12-23T00:44:08+00:00", "char": "閒", "instance_id": "v2:04:74:7:13b", "reason": "只退样本 kx-evict-srcvoid-1222"}
+{"at": "2026-12-23T00:44:08+00:00", "char": "閒", "instance_id": "v2:04:82:8:19a", "reason": "只退样本 kx-evict-srcvoid-1222"}
+{"at": "2026-12-23T13:19:33+00:00", "char": null, "instance_id": "v2:04:82:8:19a", "reason": null}
+{"at": "2026-12-19T02:38:56+00:00", "char": "飲", "instance_id": "v2:04:86:2:17b", "reason": null}
+{"at": "2026-12-23T00:44:08+00:00", "char": "閒", "instance_id": "v2:04:86:5:5a", "reason": "只退样本 kx-evict-srcvoid-1222"}
+{"at": "2026-12-23T00:44:08+00:00", "char": "閒", "instance_id": "v2:04:88:3:22b", "reason": "只退样本 kx-evict-srcvoid-1222"}
+{"at": "2026-12-23T00:44:08+00:00", "char": "閒", "instance_id": "v2:04:89:7:14b", "reason": "只退样本 kx-evict-srcvoid-1222"}
+{"at": "2026-12-23T13:19:33+00:00", "char": null, "instance_id": "v2:04:89:7:14b", "reason": null}
+{"at": "2026-12-23T01:57:32+00:00", "char": "止", "instance_id": "v2~r3314235~03~51~3~23b", "reason": "只退样本 重复例 22b 已有同图样本"}

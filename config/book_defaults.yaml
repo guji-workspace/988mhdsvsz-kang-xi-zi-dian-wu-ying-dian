@@ -1,0 +1,50 @@
+book_id: 988mhdsvsz
+book_title: 康熙字典
+book_edition: 清康熙五十五年內府刻本（哈佛燕京藏 T 5173 0735 c.1）
+volume_width: 2
+cv_version: "0.12.32"    # 12-26 用户批准由 0.10.54 升级至 0.12.32（含 pair_clf 通道与六类 basis_class）      # 12-09 升：0.10.54 big_head v9（字头上半落进夹注 a/b 半格也并，v04 139:3）；0.10.49 snap_revert_straight（界行上段折进字里退直线）、partition_head_keep、scratch_empty 校准；0.10.48 big_head v8（三点字头）；0.10.43 big_head v7（中缝两半、斜笔、带点大字）；0.10.41 big_head v6（字头最后一笔被认成單行小注的并回大字）；0.10.40 起 jiazhu_seam_snap、rebinarize、frame_strip 断框；0.10.39 起 frame_strip、bracket_vline_cut；0.10.37 起 big_head v5、grid_half_rules
+edition: keben
+expected_cols: 8          # 半叶 8 大列（12-07 看 v03 p14：有界行，四周雙邊，左框粗线约 20px）
+chars_per_line: 24        # 按小字格数：每大列注文双行、每行 24 小字；字头大字占 2 行×2 半（cv 现切成上下两半，待 cv 支持）
+top_band_frac: 0.3        # 天头很宽：版框上沿在页高约 21%，缺省 0.15 找不到
+bottom_band_frac: 0.2
+column_grid: true         # 书名外的括线会被当界行，自由模式列距乱；网格模式 8 列全过闸
+reference_profile: text     # 参校本是不分行全文（四庫本），整书同一形态
+ink: {}                   # 墨层＋二值化（sheldon 12-07：处理图片一律先二值化）
+params:
+  column_band:
+    first_valley: true    # 抹界行取界行衰减后第一个谷（KX 12-09）：贴界行的字笔不再连界行整块抹白；v03 整册 A/B 11 列变、字块 42 格变，救回 韻戚亦何相推極等约 20 格，界行渣回来约 5 格
+  column_warp:
+    rebinarize: true      # 拉直后重新二值化，去灰边残余（CV2 #2780；KX 沙箱灰像素 0、无反色）
+  row_segment:
+    big_head: true        # 字头大字整格（cv 0.10.37 big_head v5；v03 金标召回 87.7%）
+    jiazhu_seam_snap: 0.1 # 补进段的夹注格缝吸到邻格量到的缝，修单字被劈半（KX #2785；v03 35 个人标格全复原）
+  border_detect:
+    grid_half_rules: true # 版心不当一列（v03 金标大列边对上 92%→99.6%）
+    snap_revert_straight: true  # 重定位候选≈直线被护栏拒时退直线（KX 12-09；v03 p66 c5/c7 右行被裁，整册 17 页 21 条线全改对）
+  cell_shrink:
+    frame_strip: {}       # 字块里与字分离的圆圈、八角框片剥除（CV2 #2753；v03 变 2270 格，看图未见误伤）
+    bracket_vline_cut: true  # 书名框长竖边切格前抹白（KX #2754；v03 外缘竖线字块 4318→2240，8 个被劈开的字复原）
+    partition_head_keep: true  # 字头整块不挪下格（CV2；v03 20 列变化全好，37:2 唐复整）
+    scratch_empty: true   # 细长竖条划痕／书名框上沿记空（CV2 0.10.49 校准后 v03 9 格 scratch_only 全对，一/二/○ 不再误伤）
+  char_decide:
+    tie_pairs:
+      - {a: "㑹", b: "會", basis: "康熙 03/04 实测形近分不开（用户 2026-12-26 批准启用）"}
+  glyph_ocr:
+    enabled: true         # 3f 外部单字 OCR（Unicode 全表，覆盖康熙字典生僻字；KX 12-17：03 册 395 个人裁格单用首位 79.2%，旧 3b 66.8%）
+  glyph_candidate:
+    enabled: true         # 3c 按图候选（cv 12-16 起缺省开，0.10.54 缺省关故显式写）
+    ocr_fuse: 0.01        # 并进 3f 识别：03 册 395 格 3c 首位 65.3→80.3%、前 10 89.4→96.5%（KX 12-17，λ 扫 0.003–0.05，0.01 最稳）；font_rerank 增益≈0 且慢（1 秒/格），不开
+  glyph_match:
+    stages:
+      pair:
+        model: config/groups/pair_clf.json
+        final: false      # 12-29 启用首批 Kangxi pair_clf（sim_model 0383b09d3b71）；先只出证据，过 decide-bench 放错 0 再开 final: true
+
+# 书层刻形字对（KX 12-23，GM3 点名；manager 放行闸读，cv 不读顶层 seed_admit，不改指纹）：两形都是原书刻形、照图记，故不写 ">取"。
+# 依据与干跑：ai-team domain/KX/康熙刻形字对表-1223/README.md
+seed_admit:
+  # 12-24 用户令加三对（彙彚、卽即、増增；増增以用户更正为准，书里全是增）；12-28 用户批准加 補𥙷>補（44+55 格）
+  # 12-29 撤出盲放 𠀤𡘋>𡘋：Vol 05 全量 677 格看图复核证实同在集韻…切音槽位内原书实刻 𡘋 630 格（93.0%）、夶 47 格（7.0%）、𠀤 0 格，文意不可分。
+  # 06+ 册须先走 config/groups/pair_clf.json 的 夶𡘋 分类器（tier=2, p_min=0.994242, 留出 382/677 零错）＋底横特征/看图区分后再定，不得盲放为 𡘋。
+  ref_carved_pairs: "為爲,从從,逺遠,高髙,奇竒,彙彚,卽即,増增,補𥙷>補"

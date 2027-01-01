@@ -1,0 +1,1063 @@
+{
+ "corpus_version": 3,
+ "created": "2026-12-29",
+ "built_with": {
+  "cv_version": "0.12.53",
+  "cv_commit": "e2f252b"
+ },
+ "note": "康熙字典：新增维基文库 v05（339页，人部十五畫至又部，ext_CJK=2,590，〓=0，□=0，CC BY-SA 4.0）作补缺本",
+ "code_tables": {
+  "NEVER_MATCH_FAMILIES": "738c62b60675975bb0af926891df2ebb8b3f3138a804a31ef982b7bc92bebbdf"
+ },
+ "items": [
+  {
+   "group": "charset",
+   "root": "repo",
+   "path": "config/charset/charset.ranges.tsv",
+   "size": 142909,
+   "sha256": "25b376f4757b7f9c6cb37e8d1d82c71f97c5fed98b241c0835b15a745d4ea1d8"
+  },
+  {
+   "group": "charset",
+   "root": "repo",
+   "path": "config/charset/report.json",
+   "size": 1667,
+   "sha256": "bff36d18665b0f11f06d2a546efba8912b416c3e7d3aa880130f927d63127052"
+  },
+  {
+   "group": "charset",
+   "root": "repo",
+   "path": "config/charset/symbols.tsv",
+   "size": 435,
+   "sha256": "83b93394a5ebdeb9ecc245bc11f7e58d7b7d9471e0265e4b0ab626cedcbd5e43"
+  },
+  {
+   "group": "charset",
+   "root": "repo",
+   "path": "config/charset/variants.tsv",
+   "size": 41554,
+   "sha256": "78bd72f2b6a60739320e9333d3ec36ea5cd9082b780a3ea757b9c8312a529be3"
+  },
+  {
+   "group": "confusable",
+   "root": "repo",
+   "path": "config/confusable_font_clean.json",
+   "size": 94077,
+   "sha256": "5ff1f879fb9c7617190a61cb5821025cc337b1a1e4b665b0bf6d6236cf69451b"
+  },
+  {
+   "group": "confusable",
+   "root": "repo",
+   "path": "config/confusable_font_degraded.json",
+   "size": 233911,
+   "sha256": "6d855690012076cce0f0850d60515ee2e5a865ced90e8cf05f5f23dd1bb8042f"
+  },
+  {
+   "group": "confusable",
+   "root": "repo",
+   "path": "config/confusable_human.json",
+   "size": 8883,
+   "sha256": "160832ed38acbaeb0fda0934d33ff8d0f78968ad7974dd320f42cbf05a076b7e"
+  },
+  {
+   "group": "variants",
+   "root": "repo",
+   "path": "config/dicts/variants.auto.tsv",
+   "size": 133424,
+   "sha256": "d2d76d23b0422f9b3ad6a2fe7b9daa6a304a6b890ac059cf83bf0cdca5302fae"
+  },
+  {
+   "group": "variants",
+   "root": "repo",
+   "path": "config/dicts/variants.pairkind.tsv",
+   "size": 47089,
+   "sha256": "1bae0844375506909fd4ee5a6cc2012c550825b8b688fd7d3afa74ab3f78d183"
+  },
+  {
+   "group": "variants",
+   "root": "repo",
+   "path": "config/dicts/variants.tsv",
+   "size": 1598,
+   "sha256": "1fae75a26e5cc88b2083407c10faa59f3374ca4d594cbea85e8d5e4b920203b1"
+  },
+  {
+   "group": "rules",
+   "root": "repo",
+   "path": "config/groups/can/ids_override.tsv",
+   "size": 697,
+   "sha256": "62fc1234825b968d86385d509ab5ea46da824076bf9a579fee8e8b328de71ed5"
+  },
+  {
+   "group": "rules",
+   "root": "repo",
+   "path": "config/groups/chuo/rules.yaml",
+   "size": 321,
+   "sha256": "7fc5635eb7776c70bab73c86c3dbba18a4675ccecb13400561c622b165dd7492"
+  },
+  {
+   "group": "rules",
+   "root": "repo",
+   "path": "config/groups/ci/rules.yaml",
+   "size": 579,
+   "sha256": "891ccd9adf1e8d92c43213214dbf4cd29731c71cffaf2beb4e286840517971af"
+  },
+  {
+   "group": "rules",
+   "root": "repo",
+   "path": "config/groups/dt/rules.yaml",
+   "size": 2071,
+   "sha256": "5449988547e8a7f2ca7360bfbb2f7d6b64140671393d0161d3ff1480772a7f68"
+  },
+  {
+   "group": "rules",
+   "root": "repo",
+   "path": "config/groups/em/rules.yaml",
+   "size": 1225,
+   "sha256": "957819d452dfa39b672bc379055a16f2aad5b3d9d4eb0e67e212ea87b88b0692"
+  },
+  {
+   "group": "rules",
+   "root": "repo",
+   "path": "config/groups/fc/rules.yaml",
+   "size": 1297,
+   "sha256": "6a217206523adf4c1f31bb7b20950741b60dde848850ef654dd72623c168827d"
+  },
+  {
+   "group": "rules",
+   "root": "repo",
+   "path": "config/groups/feng/rules.yaml",
+   "size": 697,
+   "sha256": "1656bc5c1ac27c921c97154b4cd03b7ef18c79e152813146d4fdce66be0e12e5"
+  },
+  {
+   "group": "rules",
+   "root": "repo",
+   "path": "config/groups/guan/rules.yaml",
+   "size": 3425,
+   "sha256": "f94a6f64ac01e49bcf4d4913b875d122952baa95c132e85592d00f88f209cbc3"
+  },
+  {
+   "group": "rules",
+   "root": "repo",
+   "path": "config/groups/hou/rules.yaml",
+   "size": 1432,
+   "sha256": "e08464e3fe9b6e212ad82cabe307f5cde323c5ddcf45ec5d34a6ca46344e19e5"
+  },
+  {
+   "group": "rules",
+   "root": "repo",
+   "path": "config/groups/js/rules.yaml",
+   "size": 1702,
+   "sha256": "c989fd8b51473b34f0e35673d1ca0c4da8726b5a1a51c86c6a073a4f1e860724"
+  },
+  {
+   "group": "rules",
+   "root": "repo",
+   "path": "config/groups/jue/ids_fine.tsv",
+   "size": 596,
+   "sha256": "694a51d07395a200a9358f872c54c6a11f083a6b12981de21faf183a25bbe24d"
+  },
+  {
+   "group": "rules",
+   "root": "repo",
+   "path": "config/groups/jys/rules.yaml",
+   "size": 2325,
+   "sha256": "a61bb80280470f5817f052d36a25ba2e739b1eb7cd0181d0849fbf315b82813c"
+  },
+  {
+   "group": "rules",
+   "root": "repo",
+   "path": "config/groups/kgc/rules.yaml",
+   "size": 645,
+   "sha256": "403e7d73e634dbb5a902ddf66f5e527f58591200a58ed2bae112741b67251101"
+  },
+  {
+   "group": "rules",
+   "root": "repo",
+   "path": "config/groups/liang/rules.yaml",
+   "size": 1226,
+   "sha256": "6b1dee7272df6611406a4de105a16d93ae455885f0aac60d7519e5a0d1347b66"
+  },
+  {
+   "group": "rules",
+   "root": "repo",
+   "path": "config/groups/ly/rules.yaml",
+   "size": 1600,
+   "sha256": "301820cff188824813f2887bf4ef7d6b392119e9bde2912b9b9a7c401ec0cd4e"
+  },
+  {
+   "group": "rules",
+   "root": "repo",
+   "path": "config/groups/mb/rules.yaml",
+   "size": 3074,
+   "sha256": "d7750f3b88e93da4c2360739cebab9c328f1528061c3309df6e5905e4cf60822"
+  },
+  {
+   "group": "rules",
+   "root": "repo",
+   "path": "config/groups/men/rules.yaml",
+   "size": 402,
+   "sha256": "8aeda3107dd40e8f48eabf7694da9f41804abc6799f7fdd6f93012c0c56dc7e9"
+  },
+  {
+   "group": "rules",
+   "root": "repo",
+   "path": "config/groups/mz/rules.yaml",
+   "size": 1060,
+   "sha256": "0fc63b5ccae1dee0db6df5ea5e6c611889599f8a0624d6dff1ab486ea14f8ad7"
+  },
+  {
+   "group": "rules",
+   "root": "repo",
+   "path": "config/groups/rm/rules.yaml",
+   "size": 1342,
+   "sha256": "6732a520e09cce4c083229c906b545bad15172f6ae30615bbb579734ae1f8cf1"
+  },
+  {
+   "group": "rules",
+   "root": "repo",
+   "path": "config/groups/rr/rules.yaml",
+   "size": 1933,
+   "sha256": "450b449efe7aee1246ed1d48a67b2cc47fc1920db1b6010183cbdb4229d5525b"
+  },
+  {
+   "group": "rules",
+   "root": "repo",
+   "path": "config/groups/ry/rules.yaml",
+   "size": 2970,
+   "sha256": "d4e1ded83ac65d38fbebd8712dd6b2e12fec3f8f9243120a3e59dee94e2ef9df"
+  },
+  {
+   "group": "rules",
+   "root": "repo",
+   "path": "config/groups/sb/rules.yaml",
+   "size": 2820,
+   "sha256": "1da997bd4accc95feeafd475b70cd31bac6eab7667614a0814835ebf6c7c744b"
+  },
+  {
+   "group": "rules",
+   "root": "repo",
+   "path": "config/groups/shen/ids_override.tsv",
+   "size": 726,
+   "sha256": "8a17f9856dfd438927d2f313628ca659302cea7e4bfb06b295be1f65d6a2dc19"
+  },
+  {
+   "group": "rules",
+   "root": "repo",
+   "path": "config/groups/ts/rules.yaml",
+   "size": 975,
+   "sha256": "3218f15f2eec5690000428a6a6fdf365e7c3d9f6fc171fc134e395abbcbd2e4c"
+  },
+  {
+   "group": "rules",
+   "root": "repo",
+   "path": "config/groups/tsh/rules.yaml",
+   "size": 557,
+   "sha256": "268e72b7e56ad8db5e617a674573536a93977752e0a22a7b824cee901c1453ee"
+  },
+  {
+   "group": "rules",
+   "root": "repo",
+   "path": "config/groups/wj/rules.yaml",
+   "size": 2014,
+   "sha256": "fa468ed4fb444f4dd705e9488762c10c0cca051c63f71cc5fb1cde99f9678ada"
+  },
+  {
+   "group": "rules",
+   "root": "repo",
+   "path": "config/groups/wm/rules.yaml",
+   "size": 2260,
+   "sha256": "110ec360a0184559fa326cf234880cdb9d033beb48ac7cf2a22f37d90c29acfe"
+  },
+  {
+   "group": "rules",
+   "root": "repo",
+   "path": "config/groups/wu/rules.yaml",
+   "size": 1683,
+   "sha256": "a811de939f12902b54fc7436dadf5644adfd1ff11bc3fcb3412517d0f0723e41"
+  },
+  {
+   "group": "rules",
+   "root": "repo",
+   "path": "config/groups/wxs/rules.yaml",
+   "size": 900,
+   "sha256": "7e8426351ef91c2dd20bd9cfd9933fe5e1b120b09ff45b888353c9fd0f95d735"
+  },
+  {
+   "group": "rules",
+   "root": "repo",
+   "path": "config/groups/wyu/rules.yaml",
+   "size": 2674,
+   "sha256": "5096a03524d43712883a8ea3bf04651a37ed850537f692535b63109c9f502627"
+  },
+  {
+   "group": "rules",
+   "root": "repo",
+   "path": "config/groups/xz/rules.yaml",
+   "size": 628,
+   "sha256": "185e7e3a91d33b2e8191fc69c4e92d660e05f3396a5d91fbc7c16aea190b2f76"
+  },
+  {
+   "group": "rules",
+   "root": "repo",
+   "path": "config/groups/yh/rules.yaml",
+   "size": 1116,
+   "sha256": "8303080977350f8fa8a329e851f7fea0cc33e2ae1868c38012a77934c12ad768"
+  },
+  {
+   "group": "rules",
+   "root": "repo",
+   "path": "config/groups/yi_560/ids_override.tsv",
+   "size": 1412,
+   "sha256": "8f9d4b562c26dbb7b345b0a3ebe4e313d125a5e908b3094a7c88233f02839a5f"
+  },
+  {
+   "group": "rules",
+   "root": "repo",
+   "path": "config/groups/yr/rules.yaml",
+   "size": 523,
+   "sha256": "89d5b647c268832d0c146396586fe4a6444bafe5953e6cc7363117681477d674"
+  },
+  {
+   "group": "rules",
+   "root": "repo",
+   "path": "config/groups/yt/rules.yaml",
+   "size": 749,
+   "sha256": "c5bb335377c8e6ae5359bb58937aa749e249d517e12eacf0f08e6d9a1cb9a934"
+  },
+  {
+   "group": "rules",
+   "root": "repo",
+   "path": "config/groups/yz/rules.yaml",
+   "size": 7666,
+   "sha256": "d56e07479fe846bacfa55bbd5adc7f13f33bb7282a419f9352bf0af739ebb1d5"
+  },
+  {
+   "group": "rules",
+   "root": "repo",
+   "path": "config/groups/zh/rules.yaml",
+   "size": 1150,
+   "sha256": "3fd3f006fe70dd1a3dbbc51d5ce033cf3726d87a5ab4347dac6ed07392de3a7f"
+  },
+  {
+   "group": "rules",
+   "root": "repo",
+   "path": "config/groups/zw/rules.yaml",
+   "size": 1541,
+   "sha256": "e680543903f4392577a9227dd75bfee638e6f60a738d74426a30fa9e3e76dcd5"
+  },
+  {
+   "group": "rules",
+   "root": "repo",
+   "path": "config/groups/zy/rules.yaml",
+   "size": 9661,
+   "sha256": "cb415b487706b0f951e81ed7a80ec0ee8c56c97da37c143794df974719ad523b"
+  },
+  {
+   "group": "ids",
+   "root": "repo",
+   "path": "config/ids/LICENSE.ids",
+   "size": 1063,
+   "sha256": "f1d89fe379529df4166f75142ff82c7cc302795ec992e2a64c189aa8733da419"
+  },
+  {
+   "group": "ids",
+   "root": "repo",
+   "path": "config/ids/components_v1.tsv",
+   "size": 22279,
+   "sha256": "490c8f37a969c37f916b07350578efbae1175409ad1ca7d5319b8e6c391d8528"
+  },
+  {
+   "group": "ids",
+   "root": "repo",
+   "path": "config/ids/confusable_pairs_v1.tsv",
+   "size": 635295,
+   "sha256": "224e559943f8b2531174f5ff144b1a5f0b11f788c7ccc894aa91d319be55b501"
+  },
+  {
+   "group": "ids",
+   "root": "repo",
+   "path": "config/ids/ids_confusable_pairs_v1.tsv",
+   "size": 2423070,
+   "sha256": "68aa564ca9d42f96cf0fac69529c5b7fc6b55c578b12229cc7ce1fdf5c295283",
+   "store": "r2"
+  },
+  {
+   "group": "ids",
+   "root": "repo",
+   "path": "config/ids/ids_lv1.txt",
+   "size": 2058685,
+   "sha256": "cf202b766fc8b9bd09bf4e77a89b816ea1e5f607297b1269c10c3e34ce00ee2c",
+   "store": "r2"
+  },
+  {
+   "group": "confusable",
+   "root": "repo",
+   "path": "config/iron_extra_confusable.json",
+   "size": 1135,
+   "sha256": "85d8de0c1c199de56576530180cae86f688f87dac00e3298c9fdc4984bd769bc"
+  },
+  {
+   "group": "notes",
+   "root": "repo",
+   "path": "config/jiazhu/version_notes.json",
+   "size": 7350,
+   "sha256": "7f13f4feaccc906a3a52f88c7b076e49a04b594966cc129959e75bc793a4fcc3"
+  },
+  {
+   "group": "charset",
+   "root": "repo",
+   "path": "config/kangxi/kirgkangxi.tsv",
+   "size": 1490020,
+   "sha256": "639e31a01ca3a1ffc8fe4fdca23de7b065208a546d72642f8e468cda5fa4ef12",
+   "store": "r2"
+  },
+  {
+   "group": "charset",
+   "root": "repo",
+   "path": "config/kangxi/kx2ucs.txt",
+   "size": 762003,
+   "sha256": "829b30305bcccff33b35f736af6e3b91262c65bfbdc3a393079672cf10b4927a"
+  },
+  {
+   "group": "near_groups",
+   "root": "repo",
+   "path": "config/near_groups/handling.json",
+   "size": 7177,
+   "sha256": "c18396222e134c7107c5aee150239125609c524bb3b66ea2030ba097bc1029e8"
+  },
+  {
+   "group": "near_groups",
+   "root": "repo",
+   "path": "config/near_groups/registry.json",
+   "size": 83099,
+   "sha256": "7d851427b0889121338b80724f94bd419f45ed27d5d35aea89392e6d7cb27c8b"
+  },
+  {
+   "group": "near_groups",
+   "root": "repo",
+   "path": "config/near_groups/shape_pairs.json",
+   "size": 220051,
+   "sha256": "edff653374b0f9dd8e25211b9084e62bfa67c1b377e90d83291f4ccff836c8bb"
+  },
+  {
+   "group": "near_groups",
+   "root": "repo",
+   "path": "config/near_groups/subgroups.json",
+   "size": 1012,
+   "sha256": "67517f376883dcf04169409a8f1baf134b860f7e5b376a117ee9590d54d9267e"
+  },
+  {
+   "group": "near_groups",
+   "root": "repo",
+   "path": "config/near_groups/type_override.json",
+   "size": 55392,
+   "sha256": "454d0ea16edd93dbd7bf4a50642d1d79733bab61ff7170e18bd3cddf49c2e851"
+  },
+  {
+   "group": "near_groups",
+   "root": "repo",
+   "path": "config/near_groups/v2.json",
+   "size": 925998,
+   "sha256": "71c267bf47265285e581417ff6a960fd3c38e7e1b70fbe18b9170fb173ed51bd"
+  },
+  {
+   "group": "near_groups",
+   "root": "repo",
+   "path": "config/near_groups/wenyi.json",
+   "size": 6345,
+   "sha256": "73dab7ef737d5b4fb1fb8969a59eb1a7a4d81c95d8774f465b69a733db2068b9"
+  },
+  {
+   "group": "variants",
+   "root": "repo",
+   "path": "config/variants/books/wuyingdian_zongmu.json",
+   "size": 70277,
+   "sha256": "db7aedda4a9549567f63c2ec06ea29c4a0e98f10f24059a84da14f1ebdd532fd"
+  },
+  {
+   "group": "variants",
+   "root": "repo",
+   "path": "config/variants/local_edges.json",
+   "size": 15152,
+   "sha256": "89e3c8bce994d60bda0bef45708e8da40096bbea24f1e8ecf9cd3fbb8363d2e0"
+  },
+  {
+   "group": "variants",
+   "root": "repo",
+   "path": "config/variants/never_group.json",
+   "size": 11599,
+   "sha256": "f87c64f0f8a4b7b85b3c59f0218a7d8a6ad7e27dcfa77e670b76593e90afb04e"
+  },
+  {
+   "group": "variants",
+   "root": "repo",
+   "path": "config/variants/report.json",
+   "size": 5658,
+   "sha256": "d9750ed651cf5e3433afb161491205004586e37797602c4b176c006a025d8cd3"
+  },
+  {
+   "group": "variants",
+   "root": "repo",
+   "path": "config/variants/variants.json",
+   "size": 3313588,
+   "sha256": "72a94c82e4a1bd6709c5cf42d3265bfa13b6fba4cfdee3ee625e9f8d5a3bbd76",
+   "store": "r2"
+  },
+  {
+   "group": "reference",
+   "root": "repo",
+   "path": "corpus/external/daizhige_ru_yi.txt",
+   "size": 15306314,
+   "sha256": "a8040566a551276ef35280240462de89f7e0bf954432b3dfd58fe57c3f555cbc",
+   "store": "r2"
+  },
+  {
+   "group": "reference",
+   "root": "repo",
+   "path": "corpus/external/daizhige_zhaoling.txt",
+   "size": 15352928,
+   "sha256": "9e94cb0569329ea194ef7f33364587d96000d9b6132576db98e4dbb25552f315",
+   "store": "r2"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/kx_cd_tongwen_v03.txt",
+   "size": 89188,
+   "sha256": "b2c64428ff9a07bf99d13a2755ea515c59440ac7cf67eae160809a67249670cc"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/kx_cd_tongwen_v04.txt",
+   "size": 180019,
+   "sha256": "66f8d5b61b032bd4d0d4dfc3c21b38f0a6693995ebc03c4ce77cd3bded84ec4b"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/kx_cd_tongwen_v05.txt",
+   "size": 258572,
+   "sha256": "bcb6f6f64748a55ab0c81196231597a236e3e2ade55de3ee4f6a9de4fb188322"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/kx_cd_tongwen_v06.txt",
+   "size": 293808,
+   "sha256": "67a7ec3174221c3b662a56d3aed356ab98c3f0e94491420deb8f2e64ce2b109c"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/kx_cd_tongwen_v07.txt",
+   "size": 128923,
+   "sha256": "92dbad2c0240f3d955c3dbbd6268edc8c35ced604f1c778ce10499806af187cb"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/kx_cd_tongwen_v08.txt",
+   "size": 173084,
+   "sha256": "4761c83ae0fb8221c1774231f01c3fdba9660ca77e20c389146c8e5cf55e6a79"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/kx_cd_tongwen_v09.txt",
+   "size": 170840,
+   "sha256": "c54d97a441ee527ddc98908a931d423e4b952988e29598e9d973a5106e97b446"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/kx_cd_tongwen_v10.txt",
+   "size": 152230,
+   "sha256": "55d751c3a4b60add09a20f9ce37bc2e48019bc893289c5c8417e2a45acfa225e"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/kx_cd_tongwen_v11.txt",
+   "size": 226945,
+   "sha256": "b049f96f0f453be4f3900d34ab227e167e5fc92c36f37fb905109f5fd20eed24"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/kx_cd_tongwen_v12.txt",
+   "size": 195115,
+   "sha256": "1be103579e30685ab36ebb6e0e2880575dfb43dedb1047bc3c4fbbd2c6c85b57"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/kx_cd_tongwen_v13.txt",
+   "size": 287570,
+   "sha256": "ba945787d78d38e9d5c8762a3cef843fb5244871bd5b54231fd7d2a017556203"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/kx_cd_tongwen_v14.txt",
+   "size": 99802,
+   "sha256": "f29980629123d11f4d11972d6f46166eefba5dc8ca56a69b9735d759f53a1068"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/kx_cd_tongwen_v15.txt",
+   "size": 123923,
+   "sha256": "f03f5b22784b2a2347ac65637f919d0562ad6f32049a4a9a379e83c7dd2aab1f"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/kx_cd_tongwen_v16.txt",
+   "size": 327071,
+   "sha256": "7ae1a00b498cb59833e4f91fef0ae576b82d9a41060ff4759b39593d10dc9eeb"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/kx_cd_tongwen_v17.txt",
+   "size": 194242,
+   "sha256": "6db1cb6590ddfc29ca29f56e20f590e6ebd5c6938e862158cd50ec0cfa3f8ee9"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/kx_cd_tongwen_v18.txt",
+   "size": 343443,
+   "sha256": "8b8abac453505396fe88e70e4b70481e066489e4fec6bcffa414196df60ecc34"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/kx_cd_tongwen_v19.txt",
+   "size": 146431,
+   "sha256": "6fbda2eb5db0ddf852b6c53194e2e48185c24dfbcaf22603b78ad34fac972784"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/kx_cd_tongwen_v20.txt",
+   "size": 181623,
+   "sha256": "ca58529185d5049e4c2abc246320ef2093542e5ee83dcc57342fc95577240146"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/kx_cd_tongwen_v21.txt",
+   "size": 247863,
+   "sha256": "a1064351467af2ff5b50b26113511a6c82bd64439359e8484d82abdf619e62ff"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/kx_cd_tongwen_v22.txt",
+   "size": 282591,
+   "sha256": "548c96a73246bc1a936340161ddb7bbd6536f3623cde59e02df69692d60ebd89"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/kx_cd_tongwen_v23.txt",
+   "size": 279890,
+   "sha256": "13085adb4d95ff833ee6bedd2d976d3e3dab3ec9993c744cebdd9d201dc49d55"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/kx_cd_tongwen_v24.txt",
+   "size": 232864,
+   "sha256": "5f44a5248249d13a25f8d455a598852b27a6dded4f1ec5f8074112d453f74c3a"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/kx_cd_tongwen_v25.txt",
+   "size": 321706,
+   "sha256": "71a0b14325313dd9aed7c84ec828edecbf311748663a92ecc4bae082121b5783"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/kx_cd_tongwen_v26.txt",
+   "size": 235883,
+   "sha256": "65ff9f5848367c8efe0a21d74709830957e5e6af662b262b02af80e7df76adfc"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/kx_cd_tongwen_v27.txt",
+   "size": 300616,
+   "sha256": "6e7c31b79659cf4819563d81584ac1497ec6039528a5d32206189c13aeef6cfb"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/kx_cd_tongwen_v28.txt",
+   "size": 207110,
+   "sha256": "68cb3a4eac6e3e6cb06fa5ff50d009b47b67a64db7e2e9fd9c10216a42f3786c"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/kx_cd_tongwen_v29.txt",
+   "size": 124254,
+   "sha256": "ebf60b75478450d270f964c281a2a8264c7f9d4095d25aefaa0073040dd3c9ae"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/kx_cd_tongwen_v30.txt",
+   "size": 313102,
+   "sha256": "5ea96963fa1aba2583bbd7110718d844bca84aab9206a50c65d59bc666870228"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/kx_cd_tongwen_v31.txt",
+   "size": 272880,
+   "sha256": "9385b4bdbabb8201900a9d92b08a7efed7d3363be3556fa57bd07041a526018c"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/kx_cd_tongwen_v32.txt",
+   "size": 304935,
+   "sha256": "f6eba9f297075f9ee726186c266fc1d7dd4a017b110cca5e6ea20274aca469a1"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/kx_cd_tongwen_v33.txt",
+   "size": 257231,
+   "sha256": "5963cf82365547ee73c0c926dc686f9460fb220ac3196b9935511545a14be85c"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/kx_cd_tongwen_v34.txt",
+   "size": 339546,
+   "sha256": "6db695446910a2b32a3953d0d405268d43b7576511f8c35b3dabb562ed1c07fa"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/kx_cd_tongwen_v35.txt",
+   "size": 179697,
+   "sha256": "322fd1604ee5f7f4fb6b886fa1847c7bee7e8f26cb1a9736db704e46a082e4e7"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/kx_cd_tongwen_v36.txt",
+   "size": 171233,
+   "sha256": "57f9024e5202fb584c646580da05cdafd1d31a2e7e117eb1fcb15ec97bbc996b"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/kx_cd_tongwen_v37.txt",
+   "size": 228243,
+   "sha256": "79f3bc50045771ee4cfe6e50ef55e10a06d7058dbb2dddd6b974f6e7974a1c9c"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/kx_cd_tongwen_v38.txt",
+   "size": 176668,
+   "sha256": "e6ccbc5baf0448002d8bbd2d7b68af1c56b313183301b1e03f6d21c32f34b81f"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/kx_wikisource_v05.txt",
+   "size": 259095,
+   "sha256": "83b59f552a357faea4062fa7d23140080919cf37d93545ca1d905d83dcf07337"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/kx_wyg_kanripo_v01.txt",
+   "size": 63818,
+   "sha256": "13201d3757bb0c58df055e8c0eb24f159e6eac7af606c97b8d4e27bc30f5a637"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/kx_wyg_kanripo_v02.txt",
+   "size": 63818,
+   "sha256": "13201d3757bb0c58df055e8c0eb24f159e6eac7af606c97b8d4e27bc30f5a637"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/kx_wyg_kanripo_v03.txt",
+   "size": 71893,
+   "sha256": "e1f117b45be72df3f43a1ff554fe465e5f2f44e43d40c15ab9e6b09e11a77bae"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/kx_wyg_kanripo_v04.txt",
+   "size": 156689,
+   "sha256": "b3e7ed15e939da3ef375c5cf54b7a778d67761eb5094a499d88250457c4a2803"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/kx_wyg_kanripo_v05.txt",
+   "size": 201758,
+   "sha256": "a7853d3b87b77a686b641de955073d982a25ce311885f5da89ec8fe7e0f4c008"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/kx_wyg_kanripo_v06.txt",
+   "size": 249586,
+   "sha256": "ecdbedd47ce33678a0b8c091540e4f2c05eb2883ae75c1c6552ab397228c044c"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/kx_wyg_kanripo_v07.txt",
+   "size": 105902,
+   "sha256": "e5012ce22e462c5621e6de0c32aefa083c59bd28848366785b50de6068499b09"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/kx_wyg_kanripo_v08.txt",
+   "size": 142934,
+   "sha256": "07280eb4b135db032f8c4e73dba25e626c222c9e0af3049b4a775d93880accdc"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/kx_wyg_kanripo_v09.txt",
+   "size": 137282,
+   "sha256": "730949754285ae9b759c9bc30ff6e3110c77589f6a5481c09e886e989f7d96b1"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/kx_wyg_kanripo_v10.txt",
+   "size": 151949,
+   "sha256": "53bc03ef33d4eadb0aaa60ce2fa12d91327045ea60002118712473bbc831fb18"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/kx_wyg_kanripo_v11.txt",
+   "size": 159448,
+   "sha256": "b3c6c93520cc9c7c006cabece431ea55d73bd643c04d0672b0c7c525efac4701"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/kx_wyg_kanripo_v12.txt",
+   "size": 168251,
+   "sha256": "4b95b9cc63396d5f72153d897bd9c9b71bcca3c886d831f3bf3dd61f0a521fee"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/kx_wyg_kanripo_v13.txt",
+   "size": 268405,
+   "sha256": "4a184b216d880e337547bcef24e7e441f5c310fdfce14b51d7f627ea1a179d35"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/kx_wyg_kanripo_v14.txt",
+   "size": 88982,
+   "sha256": "c93a981968e410742fa4cceb508350f07bffe93e356245d23cfd396d2a946f61"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/kx_wyg_kanripo_v15.txt",
+   "size": 86805,
+   "sha256": "e98c4171807482b00be69fec6874e8ecf9fb47238c4ac64ada81af0385b05467"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/kx_wyg_kanripo_v16.txt",
+   "size": 277534,
+   "sha256": "1075d8462255cc37b28f40f68ce36958325861522c88ba95f0679e5298cffeac"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/kx_wyg_kanripo_v17.txt",
+   "size": 167161,
+   "sha256": "8a4e7955c9474176942dc177732f91a4501b1ae0c4d1a7c09d806ef82df150c9"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/kx_wyg_kanripo_v18.txt",
+   "size": 305870,
+   "sha256": "5af4f95950f7f3fbac6d4868ab68775bd576952a1446d09ee2482e838c9310dc"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/kx_wyg_kanripo_v19.txt",
+   "size": 147257,
+   "sha256": "a58e7c178d30b05d2f243ac849c167d47b90a8d9212d008f6a9f552953f2bb03"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/kx_wyg_kanripo_v20.txt",
+   "size": 123094,
+   "sha256": "b9ef1bbdc7fdab5a3e65f6c1820f3a71708d338580cb5a47c57de107816c9f5e"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/kx_wyg_kanripo_v21.txt",
+   "size": 213757,
+   "sha256": "79a857829452d6fdd4976d16171a097d699875ab91edfb13d89354a30e1a5a56"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/kx_wyg_kanripo_v22.txt",
+   "size": 274471,
+   "sha256": "28ac67dd9e2baf5a0ec14496d2584cf7a93b2b31a5f8b1df5eb765492940221d"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/kx_wyg_kanripo_v23.txt",
+   "size": 224348,
+   "sha256": "151af2da96204f638a347dc36bccf5552795530708e5cae75dba8f12f99e927b"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/kx_wyg_kanripo_v24.txt",
+   "size": 181294,
+   "sha256": "6bd3737297eeff5ba799095d330235a60926bd0a9967c65707d1df46bb0a7a7e"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/kx_wyg_kanripo_v25.txt",
+   "size": 276600,
+   "sha256": "26c6f09a5c6bb38eb5b5f73ef82565af2bd525acbe1182f92b71120f872314b5"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/kx_wyg_kanripo_v26.txt",
+   "size": 200522,
+   "sha256": "ff34ec2c90ac94cd591d7d8446d656a33ea4fa5b45e0c2c95c362cadb8f8d0f3"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/kx_wyg_kanripo_v27.txt",
+   "size": 270906,
+   "sha256": "35b49ef6e2ae38e97e4d4494e7b928a4eaf6863e8cdf33c7fe7fffada4a5b38b"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/kx_wyg_kanripo_v28.txt",
+   "size": 155121,
+   "sha256": "43ef23ac7e02d5f0be2765fff711ee81ae605800ec8ede8306abf0a97ba6d24a"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/kx_wyg_kanripo_v29.txt",
+   "size": 105777,
+   "sha256": "2b38a892b7c6d7662a29651e1d25c6a2e6dc52c6eb0ee3c3c66a120476a66ec5"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/kx_wyg_kanripo_v30.txt",
+   "size": 275717,
+   "sha256": "e5a9f9d8d59c940bca030ff29d6bacc6e1bd6671c1d95624b244f0c8358e94c1"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/kx_wyg_kanripo_v31.txt",
+   "size": 233699,
+   "sha256": "53ca74ae654852272634e7a79153e2cd624316257e717fa01317254702cbffb5"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/kx_wyg_kanripo_v32.txt",
+   "size": 260878,
+   "sha256": "7418fe7782c40fc8c32ab674755015973462577603c792a580ec4a9436b673cf"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/kx_wyg_kanripo_v33.txt",
+   "size": 239855,
+   "sha256": "365d3795dd3c4a6c375e5477c5990bb00dcc8dca3af2b1fef435798b6224096e"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/kx_wyg_kanripo_v34.txt",
+   "size": 253864,
+   "sha256": "b53b7ea145c0103cbd4f55365b4fb7a7de30c1527bde9ca475fbda02ebfb8b89"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/kx_wyg_kanripo_v35.txt",
+   "size": 146502,
+   "sha256": "70153488d50269067a83610a20e39d188357246d3d777833ce5d89177687cf96"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/kx_wyg_kanripo_v36.txt",
+   "size": 141464,
+   "sha256": "57ca4f653223bd969bfd64b859e1d8fcefc01c422d689ca3c77eeedac592d66d"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/kx_wyg_kanripo_v37.txt",
+   "size": 197321,
+   "sha256": "de466b39a3bf98e9f42a014ad3069f919f0297cb114e61843b04a0eee95b7eec"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/kx_wyg_kanripo_v38.txt",
+   "size": 145029,
+   "sha256": "111d57c13ecc673248a7a70ae92fe2e84c619c7e77f2eb90020e44149e225704"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/kx_wyg_kanripo_v39.txt",
+   "size": 70261,
+   "sha256": "1b35323b9c1371f1604460890ea8fbeea6e5817b227479e237f67e3cbb9720d9"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/kx_wyg_kanripo_v40.txt",
+   "size": 101610,
+   "sha256": "c40d4e9fbc4e5b9247660ed47d0f47ebe039124565bafbd3213daaebdb8fd970"
+  }
+ ]
+}

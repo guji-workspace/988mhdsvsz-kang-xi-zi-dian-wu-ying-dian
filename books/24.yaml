@@ -1,0 +1,19 @@
+id: "24"
+title: 康熙字典 第24冊（哈佛燕京藏 v.24）
+raw_dir: data_full/24
+raw_pattern: "{page}.png"
+source_rev: 1
+references:
+  - file: kx_wyg_kanripo_v24.txt
+    label: kanripo-wyg
+    form: text
+    punct: none
+    script: trad
+    accuracy: low
+    accuracy_evidence: "未量；Kanripo KR1j0048 文淵閣四庫本（非殿本），补字码 KR1098 记 𠀤，查不到的记 〓（约 0.3%）"
+corpus: 1
+period_prior: 92           # 小字行距；v03 p12/14/30/50/80 实测 92–95px，别册未量先沿用
+col_pitch: 192             # 版框内宽约 1540px／8 大列（v03 实测）
+page_kinds:
+  roster: [7]   # 卷首部首目錄（大字「X部」短列；外部参考切分无注文行＋看图）
+  cover: [1, 184]   # 前后书衣（12-07 全书普查看图）

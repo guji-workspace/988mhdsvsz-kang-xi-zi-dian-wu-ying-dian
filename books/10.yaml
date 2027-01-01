@@ -1,0 +1,34 @@
+id: "10"
+title: 康熙字典 第10冊（哈佛燕京藏 v.10）
+raw_dir: data_full/10
+raw_pattern: "{page}.png"
+source_rev: 1
+references:
+  - file: kx_wyg_kanripo_v10.txt
+    label: kanripo-wyg
+    form: text
+    punct: none
+    script: trad
+    accuracy: low
+    accuracy_evidence: "未量；Kanripo KR1j0048 文淵閣四庫本（非殿本），补字码 KR1098 记 𠀤，查不到的记 〓（约 0.3%）"
+  - file: kx_cd_tongwen_v10.txt
+    label: 同文书局光盘版
+    form: text
+    punct: none
+    script: trad
+    accuracy: mid
+    use: fill           # 只补主参校本无字的位置（同第 03/04 册；只作内部补缺证人，授权未查清不进发布物）
+    accuracy_evidence: "UniHan KANGXI 1.0 光盘（同文书局石印本谱系）；第 03 册人裁格一致 75–77%，第 04 册 16 页试跑 ref_gap 放行 3→11"
+corpus: 1
+period_prior: 92           # 小字行距；v03 p12/14/30/50/80 实测 92–95px，别册未量先沿用
+col_pitch: 192             # 版框内宽约 1540px／8 大列（v03 实测）
+page_kinds:
+  roster: [7]   # 卷首部首目錄（大字「X部」短列；外部参考切分无注文行＋看图）
+  cover: [1, 160]   # 前后书衣（12-07 全书普查看图）
+params:
+  align_ref:
+    page_fill: 3          # 补缺本文字流补缺（同第 03/04 册）
+  char_decide:
+    symbol_shape_gap: true  # 参校位无字时判形独立作证放行 ○（同第 03/04 册）
+  cell_shrink:
+    frame_detect: {circle: true, shuming: true, ring_read: true, manual_cols: true, recall: true, geometry: true, circle_recall: true, seam_open: true, recall_dash: 0.6}   # 12-27 合并 03+04 最优框检：补回 seam_open+recall_dash 0.6（防顶边/虚线书名框漏检）

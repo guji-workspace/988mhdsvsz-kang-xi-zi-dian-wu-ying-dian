@@ -1,0 +1,53 @@
+{
+ "rows": [
+  {
+   "n": 1,
+   "global": 38,
+   "book": 1,
+   "vol": null,
+   "date": "2026-12-17",
+   "note": "迁移：原 corpus: 1",
+   "legacy_token": true
+  },
+  {
+   "n": 2,
+   "global": 42,
+   "book": 1,
+   "vol": null,
+   "date": "2026-12-17",
+   "note": ""
+  },
+  {
+   "n": 3,
+   "global": 42,
+   "book": 2,
+   "vol": null,
+   "date": "2026-12-19",
+   "note": "加同文书局光盘版补缺本语料(use: fill)，同第3册钉4；r6 包起用"
+  },
+  {
+   "n": 4,
+   "global": 44,
+   "book": 2,
+   "vol": null,
+   "date": "2026-12-23",
+   "note": "v0.12.17 比对"
+  },
+  {
+   "n": 5,
+   "global": 45,
+   "book": 2,
+   "vol": null,
+   "date": "2026-12-23",
+   "note": "v0.12.18 rc 验证（b45）"
+  },
+  {
+   "n": 6,
+   "global": 46,
+   "book": 2,
+   "vol": null,
+   "date": "2026-12-23",
+   "note": "v0.12.20 rc 验收用（b46）；册 yaml 不改，正式单不受影响"
+  }
+ ]
+}

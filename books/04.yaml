@@ -1,0 +1,51 @@
+id: "04"
+title: 康熙字典 第04冊（哈佛燕京藏 v.4）
+raw_dir: data_full/04
+raw_pattern: "{page}.png"
+source_rev: 1
+references:
+  - file: kx_wyg_kanripo_v04.txt
+    label: kanripo-wyg
+    form: text
+    punct: none
+    script: trad
+    accuracy: low
+    accuracy_evidence: "未量；Kanripo KR1j0048 文淵閣四庫本（非殿本），补字码 KR1098 记 𠀤，查不到的记 〓（约 0.3%）"
+  - file: kx_cd_tongwen_v04.txt
+    label: 同文书局光盘版
+    form: text
+    punct: none
+    script: trad
+    accuracy: mid
+    use: fill           # 只补主参校本无字的位置（同第3册 12-17；字形忠实图形、与殿本订正处可能不同，只作内部补缺证人，授权未查清不进发布物）
+    accuracy_evidence: "UniHan KANGXI 1.0 光盘（同文书局石印本谱系）；第3册 107 格 ref_gap 里 W 给字 39 格、人裁格上与图一致 75–77%；第4册 16 页试跑 ref_gap 45 格里补缺放行 8 格（12-19 KX）"
+corpus: 3
+glyph_pin: 3             # 12-22 GM4：跟现行包 #30771（g3）
+cv_version: "0.12.9"   # 12-22 GM4：跟现行包 #30771(cv0.12.9-c3-g3-v04-r15-unvoid81-1222)走，与单上 override 逐项对过；原 0.11.31； 12-20 KX：升 0.11.31（frame_detect manual_cols/recall/geometry）；12-19 KX：升 0.11.30 与第3册一致（page_fill 3 须 cv≥0.11.27；0.11.27–30 新开关缺省关）；原冻结 0.11.24（档2）
+period_prior: 92           # 小字行距；v03 p12/14/30/50/80 实测 92–95px，别册未量先沿用
+col_pitch: 192             # 版框内宽约 1540px／8 大列（v03 实测）
+page_kinds:
+  roster: [7]   # 卷首部首目錄（大字「X部」短列；外部参考切分无注文行＋看图）
+  cover: [1, 156]   # 前后书衣（12-07 全书普查看图）
+params:
+  align_ref:
+    page_fill: 3          # 补缺本文字流补缺（同第3册；12-19 第4册 16 页试跑 ref_gap 放行 3→11）
+    anchor_pool_radius: 24    # 12-31 KX 对齐 05 册 PR #3032：合簇半径 8→24，消除异体归一后分散票互压
+    anchor_wildcard: "〓"     # 12-31 KX 对齐 05 册 PR #3032：保留 kanripo-wyg 〓 占原位做单字通配
+    anchor_fold_variants: true # 12-31 KX 对齐 05 册 PR #3032：锚定与 difflib 比较时按 VariantMap 1:1 归一
+    anchor_fallback_gram: 6   # 12-31 KX 对齐 05 册 PR #3032：8-gram 失败时退级 6-gram 重试
+  char_decide:
+    symbol_shape_gap: true  # 参校位无字时判形独立作证放行 ○（cv PR #2824，同第3册）
+  column_geometry: {col_kind_relax: true}   # 12-22 GM4：现行包 #30771 的 override
+  cell_shrink:
+    # 12-22 GM4 注：ring_read／circle_recall 为 false 是跟现行包 #30771 走（包里就是这样）；用户定带圈识别殿本、康熙都开，04 下次升版时要改回 true（告知 KX）。seam_open／recall_dash 同 #30771 override。
+    frame_detect: {manual_cols: true, recall: true, geometry: true, seam_open: true, recall_dash: 0.6, ring_read: true, circle_recall: false, exact_poly_erase: true, end_fallback: false}   # 12-20 KX：人钉列也找框、二遍放宽找细淡框、框几何进 cord（全册 A/B 框内格 8872→9680，无减少）；整列探书名八角框+圈并按真线位置抹框（CV2 12-10，原默认关、第3/4册从未开）；12-19 KX 第4册 16 页 A/B：5587 格只变 11 格，5 格错→对、4 格放行→待审，无误伤；12-30 二轮 98 格实证：关 split_inner（防碎切多字框）、关 recall_x_tol:24（72% 误报且慢 4×）、保 circle_recall:false（21/21 误伤 亻 部字头）
+  border_detect:
+    # 12-17 KX 第4册切分问题格：28/23/96 页列网(竖线)偏，人核竖线整串替换（右上原点 x，页中高处，升序）；
+    # 23/96 页探到的假斜线会被「借最近探测线斜率」带歪，所以开 robust_slope
+    vline_override_robust_slope: true
+    vline_overrides:
+      23: [248, 447, 630, 813, 1029, 1216, 1405, 1600, 1785]
+      28: [188, 378, 565, 755, 945, 1144, 1339, 1528, 1724]
+      96: [148, 332, 524, 722, 915, 1095, 1289, 1488, 1682]
+      134: [125.7, 324.3, 516.7, 710.5, 888.5, 1089.7, 1284.6, 1461.5, 1665.8]   # 12-19 134:4 左行字被列窗切掉左半（5 号界线压在字上 15px）；其余界线按清空带中心重定
