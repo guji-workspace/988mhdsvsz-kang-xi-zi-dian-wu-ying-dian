@@ -1,4 +1,5 @@
 id: "05"
+cv_version: "0.12.65"
 title: 康熙字典 第05冊（哈佛燕京藏 v.5）
 raw_dir: data_full/05
 raw_pattern: "{page}.png"
