@@ -236,3 +236,18 @@
 {"at": "2026-12-23T00:44:08+00:00", "char": "閒", "instance_id": "v2:04:89:7:14b", "reason": "只退样本 kx-evict-srcvoid-1222"}
 {"at": "2026-12-23T13:19:33+00:00", "char": null, "instance_id": "v2:04:89:7:14b", "reason": null}
 {"at": "2026-12-23T01:57:32+00:00", "char": "止", "instance_id": "v2~r3314235~03~51~3~23b", "reason": "只退样本 重复例 22b 已有同图样本"}
+{"at": "2027-01-02T04:25:24+00:00", "char": "百", "instance_id": "v2:03:16:3:23a", "reason": "只退样本 cv3-badlabel-20270101"}
+{"at": "2027-01-02T04:25:24+00:00", "char": "去", "instance_id": "v2:03:22:5:11b", "reason": "只退样本 cv3-badlabel-20270101"}
+{"at": "2027-01-02T04:25:24+00:00", "char": "沗", "instance_id": "v2:03:25:7:19a", "reason": "只退样本 cv3-badlabel-20270101"}
+{"at": "2027-01-02T04:25:24+00:00", "char": "春", "instance_id": "v2:03:31:3:18a", "reason": "只退样本 cv3-badlabel-20270101"}
+{"at": "2027-01-02T04:25:24+00:00", "char": "九", "instance_id": "v2:03:37:7:2a", "reason": "只退样本 cv3-badlabel-20270101"}
+{"at": "2027-01-02T04:25:24+00:00", "char": "九", "instance_id": "v2:03:37:7:6a", "reason": "只退样本 cv3-badlabel-20270101"}
+{"at": "2027-01-02T04:25:24+00:00", "char": "音", "instance_id": "v2:03:43:6:24b", "reason": "只退样本 cv3-badlabel-20270101"}
+{"at": "2027-01-02T04:25:24+00:00", "char": "音", "instance_id": "v2:03:47:6:18b", "reason": "只退样本 cv3-badlabel-20270101"}
+{"at": "2027-01-02T04:25:24+00:00", "char": "秋", "instance_id": "v2:03:57:6:19b", "reason": "只退样本 cv3-badlabel-20270101"}
+{"at": "2027-01-02T04:25:24+00:00", "char": "布", "instance_id": "v2:03:57:7:1a", "reason": "只退样本 cv3-badlabel-20270101"}
+{"at": "2027-01-02T04:25:24+00:00", "char": "大", "instance_id": "v2:03:66:1:6a", "reason": "只退样本 cv3-badlabel-20270101"}
+{"at": "2027-01-02T04:25:24+00:00", "char": "甲", "instance_id": "v2:03:66:4:5b", "reason": "只退样本 cv3-badlabel-20270101"}
+{"at": "2027-01-02T04:25:24+00:00", "char": "鳥", "instance_id": "v2:03:67:8:8b", "reason": "只退样本 cv3-badlabel-20270101"}
+{"at": "2027-01-02T04:25:24+00:00", "char": "子", "instance_id": "v2:03:73:2:10b", "reason": "只退样本 cv3-badlabel-20270101"}
+{"at": "2027-01-02T04:25:24+00:00", "char": "戸", "instance_id": "v2:04:131:5:20a", "reason": "只退样本 cv3-badlabel-20270101"}
